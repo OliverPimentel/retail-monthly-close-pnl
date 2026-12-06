@@ -1,0 +1,57 @@
+relationship 9798c55a-5784-a543-116a-ba58c170eb0c
+	fromColumn: 'Fact Sales'.sales_date
+	toColumn: 'Dim Date'.Date
+
+relationship aadbe5db-d11f-ac5e-244f-4d3d11d3b562
+	fromColumn: 'Fact Expenses'.competence_month
+	toColumn: 'Dim Date'.Date
+
+relationship 08ed3aac-9f86-a758-e9f0-8514cb1e2a28
+	fromColumn: 'Fact Allocations'.allocation_month
+	toColumn: 'Dim Date'.Date
+
+relationship 4634cd8e-cf0a-202d-040b-910d1e7ee34d
+	fromColumn: 'Fact Official Close'.close_month
+	toColumn: 'Dim Date'.Date
+
+relationship e3bf5419-e5b3-5dec-81de-12fea1bb4bfb
+	fromColumn: 'Fact Sales'.store_id
+	toColumn: 'Dim Store'.store_id
+
+relationship fe19f3c2-bcff-70a4-e6cd-f2e13dd5d044
+	fromColumn: 'Fact Expenses'.store_id
+	toColumn: 'Dim Store'.store_id
+
+relationship 9fc36a2b-9113-bd13-067c-c91897eab1fe
+	fromColumn: 'Fact Allocations'.store_id
+	toColumn: 'Dim Store'.store_id
+
+relationship 5c3dfc2a-e5f0-6be1-85fc-ae8ac13ad2a5
+	fromColumn: 'Fact Official Close'.store_id
+	toColumn: 'Dim Store'.store_id
+
+relationship d5865f13-509c-91a8-da6e-3868dc537870
+	isActive: false
+	fromColumn: 'Fact Expenses'.document_store_id
+	toColumn: 'Dim Store'.store_id
+
+relationship 8142ae9d-f983-15f9-44d6-299d167c8dbc
+	fromColumn: 'Fact Sales'.department_id
+	toColumn: 'Dim Department'.department_id
+
+relationship 2b6bbe54-b740-9a31-cab7-9cb2bbb6b948
+	fromColumn: 'Fact Expenses'.account_id
+	toColumn: 'Dim Account'.account_id
+
+relationship 67970b12-6f98-7f75-4044-28c67bcc5152
+	fromColumn: 'Fact Allocations'.account_id
+	toColumn: 'Dim Account'.account_id
+
+relationship a3ac5f2f-be9e-782e-9af2-a059f7c65859
+	fromColumn: 'Fact Expenses'.vendor_id
+	toColumn: 'Dim Vendor'.vendor_id
+
+relationship 52e96929-7536-49f4-6017-b76c80c583d3
+	fromColumn: 'Fact Official Close'.line_id
+	toColumn: 'Dim PnL Line'.line_id
+

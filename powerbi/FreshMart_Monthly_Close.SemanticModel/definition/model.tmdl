@@ -1,0 +1,29 @@
+model Model
+	culture: pt-BR
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	valueFilterBehavior: independent
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_QueryOrder = ["DataFolder","Dim Store","Dim Department","Dim Account","Dim Vendor","Fact Sales","Fact Expenses","Fact Allocations","Fact Official Close","_Measures"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table 'Dim Store'
+ref table 'Dim Department'
+ref table 'Dim Account'
+ref table 'Dim Vendor'
+ref table 'Fact Sales'
+ref table 'Fact Expenses'
+ref table 'Fact Allocations'
+ref table 'Fact Official Close'
+ref table 'Dim Date'
+ref table _Measures
+ref table 'Dim PnL Line'
+
+ref cultureInfo pt-BR
+
