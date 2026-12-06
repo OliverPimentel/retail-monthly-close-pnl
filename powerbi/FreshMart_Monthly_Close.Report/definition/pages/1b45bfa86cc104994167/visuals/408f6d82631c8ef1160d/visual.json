@@ -1,0 +1,145 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "408f6d82631c8ef1160d",
+  "position": {
+    "x": 24,
+    "y": 112,
+    "z": 8002,
+    "height": 120,
+    "width": 1872,
+    "tabOrder": 8002
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Close Difference"
+                }
+              },
+              "queryRef": "_Measures.Close Difference",
+              "nativeQueryRef": "Close Difference",
+              "displayName": "Net difference"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Absolute Difference"
+                }
+              },
+              "queryRef": "_Measures.Absolute Difference",
+              "nativeQueryRef": "Absolute Difference",
+              "displayName": "Absolute difference",
+              "format": "\"R$ \"#,0.00"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Lines with Error"
+                }
+              },
+              "queryRef": "_Measures.Lines with Error",
+              "nativeQueryRef": "Lines with Error",
+              "displayName": "Lines with error"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Clean Stores"
+                }
+              },
+              "queryRef": "_Measures.Clean Stores",
+              "nativeQueryRef": "Clean Stores",
+              "displayName": "Stores with no error"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "d514f80382b66fe98044",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "Close Difference"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "0b2966b0e7beaf92af4a",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "Absolute Difference"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "6433a00dd5d5d009943a",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "Lines with Error"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "042a541c15d6e62f09ac",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "Clean Stores"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

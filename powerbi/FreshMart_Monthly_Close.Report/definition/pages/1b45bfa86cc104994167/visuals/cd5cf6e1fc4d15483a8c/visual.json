@@ -1,0 +1,106 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "cd5cf6e1fc4d15483a8c",
+  "position": {
+    "x": 1120,
+    "y": 248,
+    "z": 3000,
+    "height": 320,
+    "width": 776,
+    "tabOrder": 3000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Fact Expenses"
+                    }
+                  },
+                  "Property": "document_number"
+                }
+              },
+              "queryRef": "Fact Expenses.document_number",
+              "nativeQueryRef": "document_number",
+              "displayName": "Document"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Fact Expenses"
+                    }
+                  },
+                  "Property": "description"
+                }
+              },
+              "queryRef": "Fact Expenses.description",
+              "nativeQueryRef": "description",
+              "displayName": "Description"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Dim Store"
+                    }
+                  },
+                  "Property": "store_name"
+                }
+              },
+              "queryRef": "Dim Store.store_name",
+              "nativeQueryRef": "store_name",
+              "displayName": "Store"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Misposted Amount"
+                }
+              },
+              "queryRef": "_Measures.Misposted Amount",
+              "nativeQueryRef": "Misposted Amount",
+              "displayName": "Misposted amount"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Notes posted in the wrong store'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
