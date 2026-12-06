@@ -1,0 +1,61 @@
+table 'Dim Store'
+	lineageTag: b593da4d-0116-43cb-9eae-00398219d591
+
+	column store_id
+		dataType: string
+		lineageTag: fb0cedf4-178c-4030-97c1-447f8a357f4b
+		summarizeBy: none
+		sourceColumn: store_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column store_name
+		dataType: string
+		lineageTag: ec326eab-aff2-49cf-ae5e-826c3aa15b74
+		summarizeBy: none
+		sourceColumn: store_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column city
+		dataType: string
+		lineageTag: fb9f481b-9f99-4485-b942-1769dd9a3b79
+		summarizeBy: none
+		sourceColumn: city
+
+		annotation SummarizationSetBy = Automatic
+
+	column sales_area_m2
+		dataType: int64
+		formatString: 0
+		lineageTag: f6237886-e2de-422c-a934-170a317c1080
+		summarizeBy: sum
+		sourceColumn: sales_area_m2
+
+		annotation SummarizationSetBy = Automatic
+
+	column opening_date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 938818b6-edb4-40a3-8ec0-ef0b964a5a9a
+		summarizeBy: none
+		sourceColumn: opening_date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	partition 'Dim Store' = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "stores.csv"),[Delimiter=",", Columns=5, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"store_id", type text}, {"store_name", type text}, {"city", type text}, {"sales_area_m2", Int64.Type}, {"opening_date", type date}}, "en-US")
+				in
+				    #"Changed Type"
+
+	annotation PBI_NavigationStepName = Navegação
+
+	annotation PBI_ResultType = Table
+

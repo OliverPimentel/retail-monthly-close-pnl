@@ -1,0 +1,112 @@
+table 'Fact Allocations'
+	lineageTag: 96473e95-645b-4887-ae6f-99bdcd65ea10
+
+	column allocation_month
+		dataType: dateTime
+		isHidden
+		formatString: Long Date
+		lineageTag: af962f34-a1c0-4576-8a10-2aec1ba46aea
+		summarizeBy: none
+		sourceColumn: allocation_month
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column pool_id
+		dataType: string
+		lineageTag: a5280a2c-3dfb-4582-9984-2d9b887c05c7
+		summarizeBy: none
+		sourceColumn: pool_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column pool_name
+		dataType: string
+		lineageTag: 3df29537-af49-44a4-918b-c1abd899c4e7
+		summarizeBy: none
+		sourceColumn: pool_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column account_id
+		dataType: string
+		isHidden
+		lineageTag: 006629b1-591b-465e-b9cb-ccc962036312
+		summarizeBy: none
+		sourceColumn: account_id
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column store_id
+		dataType: string
+		isHidden
+		lineageTag: df9926e5-3613-4a87-aed1-30c59894b43b
+		summarizeBy: none
+		sourceColumn: store_id
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column pool_amount
+		dataType: decimal
+		formatString: "R$"\ #,0.###############;-"R$"\ #,0.###############;"R$"\ #,0.###############
+		lineageTag: cf251077-3a2d-40cf-ab06-2d07add6705b
+		summarizeBy: sum
+		sourceColumn: pool_amount
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"currencyCulture":"pt-BR"}
+
+	column basis_sales
+		dataType: decimal
+		formatString: "R$"\ #,0.###############;-"R$"\ #,0.###############;"R$"\ #,0.###############
+		lineageTag: 02dc6405-577b-4c43-b91e-0e7604b0603b
+		summarizeBy: sum
+		sourceColumn: basis_sales
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"currencyCulture":"pt-BR"}
+
+	column allocation_pct
+		dataType: double
+		lineageTag: 16916653-1b26-4970-8089-478ae2d2dfc2
+		summarizeBy: sum
+		sourceColumn: allocation_pct
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column allocated_amount
+		dataType: decimal
+		formatString: "R$"\ #,0.###############;-"R$"\ #,0.###############;"R$"\ #,0.###############
+		lineageTag: 7e8f8861-15d0-4c35-936f-3678752d7e49
+		summarizeBy: sum
+		sourceColumn: allocated_amount
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"currencyCulture":"pt-BR"}
+
+	partition 'Fact Allocations' = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "allocations.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"allocation_month", type date}, {"pool_id", type text}, {"pool_name", type text}, {"account_id", type text}, {"store_id", type text}, {"pool_amount", Currency.Type}, {"basis_sales", Currency.Type}, {"allocation_pct", type number}, {"allocated_amount", Currency.Type}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_NavigationStepName = Navegação
+
+	annotation PBI_ResultType = Table
+

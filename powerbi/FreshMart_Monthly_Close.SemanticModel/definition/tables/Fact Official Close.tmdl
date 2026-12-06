@@ -1,0 +1,75 @@
+table 'Fact Official Close'
+	lineageTag: 4aaf4737-8064-4bd7-b605-8baf51ad19ed
+
+	column store_id
+		dataType: string
+		isHidden
+		lineageTag: 9dd46368-9e66-49a0-9ef5-a85f44e39350
+		summarizeBy: none
+		sourceColumn: store_id
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column close_month
+		dataType: dateTime
+		isHidden
+		formatString: Long Date
+		lineageTag: cc60a818-992a-464d-a8a9-5425132f95e4
+		summarizeBy: none
+		sourceColumn: close_month
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column line_id
+		dataType: string
+		isHidden
+		lineageTag: 7f709573-cd1c-424a-8ab8-09a6607c2905
+		summarizeBy: none
+		sourceColumn: line_id
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column line_name
+		dataType: string
+		isHidden
+		lineageTag: 4a506b5f-8750-4bc1-9195-45d62744af1f
+		summarizeBy: none
+		sourceColumn: line_name
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column amount
+		dataType: decimal
+		formatString: "R$"\ #,0.###############;-"R$"\ #,0.###############;"R$"\ #,0.###############
+		lineageTag: ea718e8c-1f83-4664-a40c-efb11eecc2b0
+		summarizeBy: sum
+		sourceColumn: amount
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"currencyCulture":"pt-BR"}
+
+	partition 'Fact Official Close' = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "official_close.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"store_id", type text}, {"close_month", type date}, {"line_id", type text}, {"line_name", type text}, {"amount", Currency.Type}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_NavigationStepName = Navegação
+
+	annotation PBI_ResultType = Table
+

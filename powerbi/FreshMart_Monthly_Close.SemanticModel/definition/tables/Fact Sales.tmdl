@@ -1,0 +1,93 @@
+table 'Fact Sales'
+	lineageTag: 901cd6d2-e3eb-4aa7-a92f-4b99328d0ca0
+
+	column sales_date
+		dataType: dateTime
+		isHidden
+		formatString: Long Date
+		lineageTag: 706bf939-eca7-4e65-951e-9473b74c6946
+		summarizeBy: none
+		sourceColumn: sales_date
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column store_id
+		dataType: string
+		isHidden
+		lineageTag: 39a6ff3f-c47d-4d83-a071-c3360a863337
+		summarizeBy: none
+		sourceColumn: store_id
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column department_id
+		dataType: string
+		isHidden
+		lineageTag: 188c0f43-c2e9-4e6b-a36c-1da70c0c03d1
+		summarizeBy: none
+		sourceColumn: department_id
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column sales_amount
+		dataType: decimal
+		formatString: "R$"\ #,0.###############;-"R$"\ #,0.###############;"R$"\ #,0.###############
+		lineageTag: 08c0a7d1-8f15-42a8-a7de-afad449e1fa2
+		summarizeBy: sum
+		sourceColumn: sales_amount
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"currencyCulture":"pt-BR"}
+
+	column quantity
+		dataType: double
+		lineageTag: 18081ad0-75fb-4f10-8757-93ae80a14869
+		summarizeBy: sum
+		sourceColumn: quantity
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column cost_amount
+		dataType: decimal
+		formatString: "R$"\ #,0.###############;-"R$"\ #,0.###############;"R$"\ #,0.###############
+		lineageTag: c8038ec3-5ba3-45cd-980c-3a08349b8258
+		summarizeBy: sum
+		sourceColumn: cost_amount
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"currencyCulture":"pt-BR"}
+
+	partition 'Fact Sales' = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "sales_daily.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"sales_date", type date}, {"store_id", type text}, {"department_id", type text}, {"sales_amount", Currency.Type}, {"quantity", type number}, {"cost_amount", Currency.Type}}, "en-US")
+				in
+				    Typed
+
+	changedProperty = IsHidden
+
+	annotation PBI_NavigationStepName = Navegação
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,121 @@
+table 'Fact Expenses'
+	lineageTag: f3313ea3-5aad-4728-9d1d-2c0288bf8cad
+
+	column entry_id
+		dataType: string
+		lineageTag: 74b619eb-4fd5-4c5f-8361-2efe3fda23f9
+		summarizeBy: none
+		sourceColumn: entry_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column store_id
+		dataType: string
+		isHidden
+		lineageTag: cc7e0a1b-4f49-4ba8-a8d3-3cee95a81524
+		summarizeBy: none
+		sourceColumn: store_id
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column document_store_id
+		dataType: string
+		isHidden
+		lineageTag: c55cfbfc-88e6-4926-872b-ddb4a5b064f1
+		summarizeBy: none
+		sourceColumn: document_store_id
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column competence_month
+		dataType: dateTime
+		isHidden
+		formatString: Long Date
+		lineageTag: 858b7d06-3cd1-4094-abaf-9153a4c3468c
+		summarizeBy: none
+		sourceColumn: competence_month
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column posting_date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: dfed30ab-c727-467e-bb21-7d459cbd8b3c
+		summarizeBy: none
+		sourceColumn: posting_date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column account_id
+		dataType: string
+		isHidden
+		lineageTag: fb78dd3c-acf8-45fe-8e4a-650ab7ed7053
+		summarizeBy: none
+		sourceColumn: account_id
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column vendor_id
+		dataType: string
+		isHidden
+		lineageTag: 895fdda2-d975-4d9f-af24-b10134185793
+		summarizeBy: none
+		sourceColumn: vendor_id
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column document_number
+		dataType: string
+		lineageTag: 6de8a910-cbee-4ec3-a79d-255712ed1738
+		summarizeBy: none
+		sourceColumn: document_number
+
+		annotation SummarizationSetBy = Automatic
+
+	column description
+		dataType: string
+		lineageTag: 360c98e1-f8be-4391-8f9d-13ca8708206a
+		summarizeBy: none
+		sourceColumn: description
+
+		annotation SummarizationSetBy = Automatic
+
+	column amount
+		dataType: decimal
+		formatString: "R$"\ #,0.###############;-"R$"\ #,0.###############;"R$"\ #,0.###############
+		lineageTag: 87af02e2-8b18-4db3-9f67-2b39b8c8c829
+		summarizeBy: sum
+		sourceColumn: amount
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"currencyCulture":"pt-BR"}
+
+	partition 'Fact Expenses' = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "expenses.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"entry_id", type text}, {"store_id", type text}, {"document_store_id", type text}, {"competence_month", type date}, {"posting_date", type date}, {"account_id", type text}, {"vendor_id", type text}, {"document_number", type text}, {"description", type text}, {"amount", Currency.Type}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_NavigationStepName = Navegação
+
+	annotation PBI_ResultType = Table
+

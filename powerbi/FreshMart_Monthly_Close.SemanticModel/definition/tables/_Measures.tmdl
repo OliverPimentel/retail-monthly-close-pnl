@@ -1,0 +1,178 @@
+table _Measures
+	lineageTag: 7726587c-af9f-405b-8d25-d8f047b46e2e
+
+	measure Revenue = SUM ( 'Fact Sales'[sales_amount] )
+		formatString: "R$"\ #,0;-"R$"\ #,0;"R$"\ #,0
+		lineageTag: 08324b79-df29-4e95-9868-b79674f9ff7c
+
+		annotation PBI_FormatHint = {"currencyCulture":"pt-BR"}
+
+	measure COGS = SUM ( 'Fact Sales'[cost_amount] )
+		formatString: "R$"\ #,0;-"R$"\ #,0;"R$"\ #,0
+		lineageTag: cca04ce6-bbec-45e8-a715-9e35a7ce4ef6
+
+		annotation PBI_FormatHint = {"currencyCulture":"pt-BR"}
+
+	measure 'Gross Margin' = [Revenue] - [COGS]
+		formatString: "R$"\ #,0;-"R$"\ #,0;"R$"\ #,0
+		lineageTag: 4c3f4189-9b27-4cd6-8a79-2a984c36a0ca
+
+		annotation PBI_FormatHint = {"currencyCulture":"pt-BR"}
+
+	measure 'Gross Margin %' = DIVIDE ( [Gross Margin], [Revenue] )
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: 9b82942b-48f6-4a15-a41b-18bb7dc7fa09
+
+	measure Expenses = SUM ( 'Fact Expenses'[amount] )
+		formatString: "R$"\ #,0;-"R$"\ #,0;"R$"\ #,0
+		lineageTag: 35d9f32d-2ed7-421c-ab6b-715498e2008c
+
+		annotation PBI_FormatHint = {"currencyCulture":"pt-BR"}
+
+	measure 'Expense %' = DIVIDE ( [Expenses], [Revenue] )
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: 6fe69dbe-3a1c-41cb-95db-0051a7a14da1
+
+	measure 'Operating Result' = [Gross Margin] - [Expenses]
+		formatString: "R$"\ #,0;-"R$"\ #,0;"R$"\ #,0
+		lineageTag: ec255e56-f955-4436-a92f-3bd60c49eda5
+
+		annotation PBI_FormatHint = {"currencyCulture":"pt-BR"}
+
+	measure 'Operating Margin %' = DIVIDE ( [Operating Result], [Revenue] )
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: 33a536eb-0fea-4178-9ab7-0e6fc579a13b
+
+	measure 'System Amount' =
+			
+			SUMX (
+			    'Dim PnL Line',
+			    VAR LineId = 'Dim PnL Line'[line_id]
+			    RETURN
+			        SWITCH (
+			            LineId,
+			            "REV", [Revenue],
+			            "COGS", - [COGS],
+			            - CALCULATE ( [Expenses], 'Dim Account'[group_id] = LineId )
+			        )
+			)
+		formatString: "R$"\ #,0;("R$"\ #,0);"R$"\ #,0
+		lineageTag: 1b66db56-07dd-4618-aaa8-33e992b7e1d0
+
+		annotation PBI_FormatHint = {"currencyCulture":"pt-BR"}
+
+	measure 'Official Amount' =
+			
+			SUMX (
+			    'Dim PnL Line',
+			    CALCULATE ( SUM ( 'Fact Official Close'[amount] ) ) * 'Dim PnL Line'[sign]
+			)
+		formatString: "R$"\ #,0;("R$"\ #,0);"R$"\ #,0
+		lineageTag: 675641f3-a384-4388-84bb-cc2f6c1eeb5c
+
+		annotation PBI_FormatHint = {"currencyCulture":"pt-BR"}
+
+	measure 'Close Difference' = [System Amount] - [Official Amount]
+		formatString: "R$"\ #,0;("R$"\ #,0);"R$"\ #,0
+		lineageTag: 98ac820c-1d9e-4d05-a42d-de391888e2a5
+
+		annotation PBI_FormatHint = {"currencyCulture":"pt-BR"}
+
+	measure 'Misposted Amount' =
+			
+			SUMX (
+			    FILTER ( 'Fact Expenses', 'Fact Expenses'[store_id] <> 'Fact Expenses'[document_store_id] ),
+			    'Fact Expenses'[amount]
+			)
+		formatString: "R$"\ #,0;-"R$"\ #,0;"R$"\ #,0
+		lineageTag: 887030e6-fb35-4492-ad72-df9c748ca5bf
+
+		annotation PBI_FormatHint = {"currencyCulture":"pt-BR"}
+
+	measure 'Expenses by Note Store' =
+			
+			CALCULATE ( [expenses], USERELATIONSHIP ( 'Fact Expenses'[document_store_id], 'Dim Store'[store_id]) )
+		formatString: "R$"\ #,0;-"R$"\ #,0;"R$"\ #,0
+		lineageTag: e80a0519-3250-439d-8436-1ac73d138478
+
+		annotation PBI_FormatHint = {"currencyCulture":"pt-BR"}
+
+	measure 'Expense % by Note Store' = DIVIDE ( [Expenses by Note Store], [Revenue] )
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: bef89fac-aee7-465a-b546-3a3e9868f662
+
+	measure 'Official Expenses' =
+			
+			- CALCULATE ( [Official Amount], NOT 'Dim PnL Line'[line_id] IN { "REV", "COGS" } )
+		formatString: "R$"\ #,0;-"R$"\ #,0;"R$"\ #,0
+		lineageTag: 1945d348-d7fe-4cb6-9dac-407660405f12
+
+		annotation PBI_FormatHint = {"currencyCulture":"es-US"}
+
+	measure 'Official Expense %' = DIVIDE ( [Official Expenses], [Revenue] )
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: 53808aa5-2108-43f9-a9c8-35709a521c3a
+
+	measure 'Absolute Difference' =
+			
+			SUMX (
+			    CROSSJOIN (
+			        VALUES ( 'Dim Store'[store_name] ),
+			        VALUES ( 'Dim PnL Line'[line_name] ),
+			        VALUES ( 'Dim Date'[Month] )
+			    ),
+			    ABS ( [Close Difference] )
+			)
+		formatString: "R$"\ #,0;-"R$"\ #,0;"R$"\ #,0
+		lineageTag: e29ad45f-0888-4007-b4bf-df90907efcc6
+
+		annotation PBI_FormatHint = {"currencyCulture":"pt-BR"}
+
+	measure 'Lines with Error' =
+			
+			COUNTROWS (
+			    FILTER (
+			        CROSSJOIN (
+			            VALUES ( 'Dim Store'[store_name] ),
+			            VALUES ( 'Dim PnL Line'[line_name] ),
+			            VALUES ( 'Dim Date'[Month] )
+			        ),
+			        ROUND ( [Close Difference], 0 ) <> 0
+			    )
+			)
+		formatString: 0
+		lineageTag: d718ce4d-bbed-4b2e-b8e3-39469f017793
+
+	measure 'Clean Stores' =
+			
+			COUNTROWS (
+			    FILTER (
+			        VALUES ( 'Dim Store'[store_name] ),
+			        [Absolute Difference] = 0
+			    )
+			)
+		formatString: 0
+		lineageTag: 847335c9-2502-45e8-a256-791851461116
+
+	measure 'Close Difference (blank)' = IF ( ROUND ( [Close Difference], 0 ) = 0 , BLANK (), [Close Difference] )
+		formatString: "R$"\ #,0;("R$"\ #,0);
+		lineageTag: ac3507ed-1a69-4aab-8024-53c4ecd213b5
+
+		annotation PBI_FormatHint = {"currencyCulture":"pt-BR"}
+
+	measure 'Note Store Gap' = [Expenses] - [Expenses by Note Store]
+		formatString: "R$"\ #,0;("R$"\ #,0);"R$"\ 0
+		lineageTag: 7b1d2c3e-4f50-4a61-8b72-9c83d4e5f601
+
+	partition _Measures = m
+		mode: import
+		source =
+				let
+				    Fonte = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("i44FAA==", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [#"Coluna 1" = _t]),
+				    #"Tipo Alterado" = Table.TransformColumnTypes(Fonte,{{"Coluna 1", type text}}),
+				    #"Colunas Removidas" = Table.RemoveColumns(#"Tipo Alterado",{"Coluna 1"})
+				in
+				    #"Colunas Removidas"
+
+	annotation PBI_ResultType = Table
+

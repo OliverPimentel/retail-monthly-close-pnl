@@ -1,0 +1,74 @@
+table 'Dim PnL Line'
+	lineageTag: ffd053da-fee3-4b81-b9b7-eaba13fad225
+
+	column line_id
+		lineageTag: a10429f9-e8fb-4899-9e8a-6dabb4344f88
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [line_id]
+
+		annotation SummarizationSetBy = Automatic
+
+	column line_name
+		lineageTag: 9f0323e8-ec63-44bb-b107-eeeff263b6c8
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [line_name]
+		sortByColumn: line_order
+
+		annotation SummarizationSetBy = Automatic
+
+	column line_order
+		isHidden
+		formatString: 0
+		lineageTag: 3b7a34f8-64b9-4ead-8b56-6eda04863abc
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [line_order]
+
+		annotation SummarizationSetBy = Automatic
+
+	column line_type
+		lineageTag: 330124d4-b365-4f8f-818b-81b2e96178c5
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [line_type]
+
+		annotation SummarizationSetBy = Automatic
+
+	column sign
+		isHidden
+		formatString: 0
+		lineageTag: 0ad9d499-ec67-46cb-90f4-7e6624283d6b
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [sign]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Dim PnL Line' = calculated
+		mode: import
+		source =
+				
+				DATATABLE (
+				    "line_id", STRING,
+				    "line_name", STRING,
+				    "line_order", INTEGER,
+				    "line_type", STRING,
+				    "sign", INTEGER,
+				    {
+				        { "REV",  "Revenue",            1,  "Revenue", 1 },
+				        { "COGS", "Cost of goods sold", 2,  "Cost",    -1 },
+				        { "G1",   "Personnel",          3,  "Expense", -1 },
+				        { "G2",   "Occupancy",          4,  "Expense", -1 },
+				        { "G3",   "Utilities",          5,  "Expense", -1 },
+				        { "G4",   "Maintenance",        6,  "Expense", -1 },
+				        { "G5",   "Logistics",          7,  "Expense", -1 },
+				        { "G6",   "Marketing",          8,  "Expense", -1 },
+				        { "G7",   "Administrative",     9,  "Expense", -1 },
+				        { "G8",   "Fees and Taxes",     10, "Expense", -1 }
+				    }
+				)
+
+	annotation PBI_Id = f23c37f0bf3a461086d51bfa2a38cd88
+

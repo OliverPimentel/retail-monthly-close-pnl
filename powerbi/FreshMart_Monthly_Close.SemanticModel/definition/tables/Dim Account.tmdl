@@ -1,0 +1,57 @@
+table 'Dim Account'
+	lineageTag: 38c7228a-cfdb-458d-861e-32e95c377e51
+
+	column account_id
+		dataType: string
+		lineageTag: b642a3b1-a39e-43e5-90db-7e264222cfd0
+		summarizeBy: none
+		sourceColumn: account_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column account_name
+		dataType: string
+		lineageTag: 6a2f5810-7314-4ecf-9417-b90c508b1ee1
+		summarizeBy: none
+		sourceColumn: account_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column group_id
+		dataType: string
+		lineageTag: 29354a81-0373-4b23-8ded-cb216d43a617
+		summarizeBy: none
+		sourceColumn: group_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column group_name
+		dataType: string
+		lineageTag: 48a100e4-cd46-40fc-9a35-15f9ce8510df
+		summarizeBy: none
+		sourceColumn: group_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column cost_behavior
+		dataType: string
+		lineageTag: 6071ffd8-5c9c-43be-a573-d1bc32f73887
+		summarizeBy: none
+		sourceColumn: cost_behavior
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Dim Account' = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "chart_of_accounts.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"account_id", type text}, {"account_name", type text}, {"group_id", type text}, {"group_name", type text}, {"cost_behavior", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_NavigationStepName = Navegação
+
+	annotation PBI_ResultType = Table
+

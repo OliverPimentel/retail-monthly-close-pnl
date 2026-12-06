@@ -1,0 +1,42 @@
+table 'Dim Department'
+	lineageTag: f68fb712-7a23-4ee5-b99f-04d9a5d085bb
+
+	column department_id
+		dataType: string
+		lineageTag: beb92a3b-9a1f-41e1-90da-ef9d61045f17
+		summarizeBy: none
+		sourceColumn: department_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column department_name
+		dataType: string
+		lineageTag: de83b58d-012f-4bd7-9551-d190ec0b43a3
+		summarizeBy: none
+		sourceColumn: department_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column has_sales
+		dataType: int64
+		formatString: 0
+		lineageTag: 7c66e0f9-71e9-4f02-afa4-f843d7ec35ff
+		summarizeBy: none
+		sourceColumn: has_sales
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Dim Department' = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "departments.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"department_id", type text}, {"department_name", type text}, {"has_sales", Int64.Type}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_NavigationStepName = Navegação
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,41 @@
+table 'Dim Vendor'
+	lineageTag: 6dfa2208-b024-4b85-9125-b4483776a513
+
+	column vendor_id
+		dataType: string
+		lineageTag: f1a2c501-31cc-44db-95aa-cf9a7849369c
+		summarizeBy: none
+		sourceColumn: vendor_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column vendor_name
+		dataType: string
+		lineageTag: 5d036350-3e97-418f-8c81-496672a4751d
+		summarizeBy: none
+		sourceColumn: vendor_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column default_account_id
+		dataType: string
+		lineageTag: e516a40d-1db9-4d54-9c57-abf0149c8568
+		summarizeBy: none
+		sourceColumn: default_account_id
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Dim Vendor' = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "expense_vendors.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"vendor_id", type text}, {"vendor_name", type text}, {"default_account_id", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_NavigationStepName = Navegação
+
+	annotation PBI_ResultType = Table
+
