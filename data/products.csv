@@ -1,0 +1,1501 @@
+product_id,product_name,department_id,sales_unit,reference_cost
+P00001,Kale Hydroponic,D1,kg,4.1
+P00002,Mushroom Large,D1,kg,5.16
+P00003,Bell Pepper Organic,D1,kg,6.2
+P00004,Pumpkin Imported,D1,kg,4.13
+P00005,Spinach Organic,D1,kg,5.66
+P00006,Kiwi Premium,D1,kg,9.06
+P00007,Grape Local,D1,kg,2.0
+P00008,Mushroom Regular,D1,kg,3.65
+P00009,Mushroom Imported,D1,kg,5.91
+P00010,Cassava Hydroponic,D1,kg,3.43
+P00011,Melon Hydroponic,D1,kg,18.29
+P00012,Passion Fruit Small,D1,kg,1.79
+P00013,Arugula Hydroponic,D1,kg,5.87
+P00014,Garlic Hydroponic,D1,kg,4.85
+P00015,Grape Large,D1,kg,7.37
+P00016,Orange Premium,D1,kg,8.41
+P00017,Spinach Premium,D1,kg,6.47
+P00018,Orange Small,D1,kg,1.37
+P00019,Sweet Potato Organic,D1,kg,6.32
+P00020,Chayote Small,D1,kg,7.49
+P00021,Cabbage Premium,D1,kg,6.64
+P00022,Strawberry Organic,D1,kg,7.75
+P00023,Bell Pepper Imported,D1,kg,8.56
+P00024,Mango Large,D1,kg,4.87
+P00025,Cassava Local,D1,kg,6.22
+P00026,Lettuce Premium,D1,kg,5.21
+P00027,Cauliflower Local,D1,kg,9.3
+P00028,Passion Fruit Premium,D1,kg,8.95
+P00029,Onion Local,D1,kg,2.48
+P00030,Sweet Potato Imported,D1,kg,3.77
+P00031,Onion Hydroponic,D1,kg,6.62
+P00032,Zucchini Premium,D1,kg,4.46
+P00033,Avocado Premium,D1,kg,3.76
+P00034,Strawberry Large,D1,kg,7.95
+P00035,Broccoli Local,D1,kg,3.87
+P00036,Potato Local,D1,kg,4.5
+P00037,Watermelon Hydroponic,D1,kg,4.16
+P00038,Mango Small,D1,kg,2.97
+P00039,Guava Imported,D1,kg,3.36
+P00040,Orange Large,D1,kg,4.63
+P00041,Beetroot Imported,D1,kg,2.69
+P00042,Cabbage Small,D1,kg,4.67
+P00043,Guava Regular,D1,kg,4.79
+P00044,Sweet Potato Regular,D1,kg,3.99
+P00045,Apple Organic,D1,kg,2.73
+P00046,Pear Small,D1,kg,1.12
+P00047,Onion Imported,D1,kg,6.37
+P00048,Grape Organic,D1,kg,2.79
+P00049,Spinach Hydroponic,D1,kg,5.58
+P00050,Spinach Small,D1,kg,4.54
+P00051,Kiwi Organic,D1,kg,4.0
+P00052,Pumpkin Organic,D1,kg,9.38
+P00053,Mushroom Premium,D1,kg,4.89
+P00054,Papaya Regular,D1,kg,5.45
+P00055,Onion Regular,D1,kg,6.19
+P00056,Tomato Organic,D1,kg,8.31
+P00057,Pear Imported,D1,kg,2.49
+P00058,Broccoli Regular,D1,kg,4.45
+P00059,Tomato Local,D1,kg,9.74
+P00060,Lemon Imported,D1,kg,2.57
+P00061,Onion Small,D1,kg,9.3
+P00062,Cucumber Hydroponic,D1,kg,1.97
+P00063,Ginger Regular,D1,kg,7.37
+P00064,Okra Large,D1,kg,2.77
+P00065,Pineapple Imported,D1,kg,2.97
+P00066,Eggplant Regular,D1,kg,5.36
+P00067,Pineapple Local,D1,kg,4.75
+P00068,Carrot Local,D1,kg,3.33
+P00069,Chayote Hydroponic,D1,kg,3.34
+P00070,Grape Small,D1,kg,3.9
+P00071,Kiwi Regular,D1,kg,3.19
+P00072,Bell Pepper Large,D1,kg,2.89
+P00073,Garlic Large,D1,kg,3.35
+P00074,Papaya Local,D1,kg,4.32
+P00075,Bell Pepper Hydroponic,D1,kg,8.34
+P00076,Cabbage Regular,D1,kg,4.96
+P00077,Apple Hydroponic,D1,kg,6.11
+P00078,Tomato Premium,D1,kg,7.41
+P00079,Spinach Imported,D1,kg,4.23
+P00080,Grape Hydroponic,D1,kg,7.44
+P00081,Kiwi Local,D1,kg,7.93
+P00082,Pumpkin Premium,D1,kg,5.67
+P00083,Cauliflower Large,D1,kg,10.73
+P00084,Eggplant Small,D1,kg,3.44
+P00085,Kale Organic,D1,kg,7.33
+P00086,Carrot Large,D1,kg,8.43
+P00087,Potato Regular,D1,kg,6.3
+P00088,Avocado Organic,D1,kg,3.67
+P00089,Chayote Imported,D1,kg,5.84
+P00090,Beetroot Organic,D1,kg,4.06
+P00091,Avocado Imported,D1,kg,3.26
+P00092,Arugula Small,D1,kg,6.98
+P00093,Garlic Imported,D1,kg,3.28
+P00094,Melon Small,D1,kg,5.44
+P00095,Broccoli Hydroponic,D1,kg,2.6
+P00096,Passion Fruit Large,D1,kg,7.59
+P00097,Pineapple Hydroponic,D1,kg,5.13
+P00098,Guava Premium,D1,kg,5.86
+P00099,Arugula Imported,D1,kg,3.15
+P00100,Watermelon Small,D1,kg,5.13
+P00101,Pineapple Premium,D1,kg,5.88
+P00102,Mushroom Hydroponic,D1,kg,10.23
+P00103,Mushroom Small,D1,kg,6.8
+P00104,Avocado Regular,D1,kg,7.83
+P00105,Pear Local,D1,kg,2.44
+P00106,Banana Regular,D1,kg,5.84
+P00107,Okra Organic,D1,kg,5.31
+P00108,Ginger Small,D1,kg,5.74
+P00109,Kale Premium,D1,kg,2.2
+P00110,Apple Large,D1,kg,2.79
+P00111,Carrot Hydroponic,D1,kg,3.79
+P00112,Kale Small,D1,kg,5.76
+P00113,Chayote Large,D1,kg,7.9
+P00114,Spinach Regular,D1,kg,5.89
+P00115,Carrot Organic,D1,kg,3.89
+P00116,Banana Small,D1,kg,3.0
+P00117,Eggplant Hydroponic,D1,kg,4.08
+P00118,Banana Local,D1,kg,12.14
+P00119,Cauliflower Small,D1,kg,6.91
+P00120,Lettuce Organic,D1,kg,2.98
+P00121,Ginger Imported,D1,kg,6.66
+P00122,Mango Premium,D1,kg,4.18
+P00123,Banana Premium,D1,kg,2.53
+P00124,Tomato Imported,D1,kg,6.14
+P00125,Potato Premium,D1,kg,12.06
+P00126,Ginger Hydroponic,D1,kg,2.38
+P00127,Watermelon Imported,D1,kg,4.24
+P00128,Lettuce Imported,D1,kg,8.18
+P00129,Passion Fruit Organic,D1,kg,2.56
+P00130,Zucchini Regular,D1,kg,6.87
+P00131,Cabbage Imported,D1,kg,3.11
+P00132,Carrot Regular,D1,kg,8.94
+P00133,Okra Premium,D1,kg,6.64
+P00134,Cabbage Organic,D1,kg,7.06
+P00135,Okra Imported,D1,kg,10.16
+P00136,Tomato Small,D1,kg,3.0
+P00137,Onion Organic,D1,kg,3.56
+P00138,Papaya Large,D1,kg,3.29
+P00139,Arugula Large,D1,kg,5.89
+P00140,Grape Imported,D1,kg,6.68
+P00141,Mushroom Organic,D1,kg,1.85
+P00142,Pineapple Regular,D1,kg,2.94
+P00143,Tomato Hydroponic,D1,kg,5.81
+P00144,Broccoli Small,D1,kg,3.57
+P00145,Spinach Local,D1,kg,6.45
+P00146,Garlic Organic,D1,kg,2.44
+P00147,Apple Small,D1,kg,3.19
+P00148,Cauliflower Organic,D1,kg,2.11
+P00149,Beetroot Local,D1,kg,5.52
+P00150,Watermelon Organic,D1,kg,7.56
+P00151,Cucumber Organic,D1,kg,7.67
+P00152,Garlic Small,D1,kg,5.79
+P00153,Pumpkin Regular,D1,kg,4.97
+P00154,Kiwi Hydroponic,D1,kg,3.25
+P00155,Sweet Potato Local,D1,kg,3.92
+P00156,Okra Local,D1,kg,4.4
+P00157,Cabbage Hydroponic,D1,kg,6.35
+P00158,Eggplant Premium,D1,kg,5.52
+P00159,Kiwi Imported,D1,kg,4.38
+P00160,Chayote Premium,D1,kg,5.57
+P00161,Cucumber Local,D1,kg,6.06
+P00162,Lettuce Hydroponic,D1,kg,3.65
+P00163,Zucchini Local,D1,kg,3.13
+P00164,Melon Local,D1,kg,4.23
+P00165,Potato Hydroponic,D1,kg,5.46
+P00166,Chayote Regular,D1,kg,1.97
+P00167,Broccoli Large,D1,kg,5.42
+P00168,Potato Imported,D1,kg,6.94
+P00169,Lemon Large,D1,kg,3.76
+P00170,Pear Regular,D1,kg,3.86
+P00171,Pumpkin Local,D1,kg,3.58
+P00172,Eggplant Local,D1,kg,4.18
+P00173,Banana Imported,D1,kg,3.0
+P00174,Pineapple Large,D1,kg,2.44
+P00175,Ginger Large,D1,kg,4.26
+P00176,Potato Large,D1,kg,1.48
+P00177,Orange Hydroponic,D1,kg,6.75
+P00178,Lettuce Local,D1,kg,6.99
+P00179,Cucumber Imported,D1,kg,7.9
+P00180,Mango Organic,D1,kg,1.37
+P00181,Beetroot Large,D1,kg,4.86
+P00182,Strawberry Imported,D1,kg,2.05
+P00183,Lettuce Small,D1,kg,4.48
+P00184,Cauliflower Premium,D1,kg,9.94
+P00185,Onion Premium,D1,kg,8.26
+P00186,Beetroot Premium,D1,kg,8.64
+P00187,Passion Fruit Local,D1,kg,2.71
+P00188,Guava Organic,D1,kg,3.93
+P00189,Zucchini Imported,D1,kg,4.65
+P00190,Pear Hydroponic,D1,kg,4.16
+P00191,Carrot Small,D1,kg,5.73
+P00192,Banana Organic,D1,kg,4.05
+P00193,Pear Premium,D1,kg,3.93
+P00194,Cucumber Small,D1,kg,8.77
+P00195,Okra Hydroponic,D1,kg,7.71
+P00196,Orange Regular,D1,kg,4.78
+P00197,Guava Small,D1,kg,2.86
+P00198,Kale Large,D1,kg,3.9
+P00199,Lemon Small,D1,kg,6.37
+P00200,Avocado Large,D1,kg,7.0
+P00201,Tomato Regular,D1,kg,1.51
+P00202,Pumpkin Small,D1,kg,2.1
+P00203,Kiwi Small,D1,kg,3.26
+P00204,Orange Organic,D1,kg,9.25
+P00205,Bell Pepper Local,D1,kg,10.03
+P00206,Cassava Imported,D1,kg,6.64
+P00207,Avocado Local,D1,kg,9.35
+P00208,Cabbage Large,D1,kg,5.14
+P00209,Cauliflower Regular,D1,kg,2.06
+P00210,Cauliflower Imported,D1,kg,3.64
+P00211,Broccoli Premium,D1,kg,4.8
+P00212,Pear Large,D1,kg,6.97
+P00213,Sweet Potato Premium,D1,kg,20.32
+P00214,Melon Large,D1,kg,5.38
+P00215,Lemon Regular,D1,kg,5.74
+P00216,Lemon Organic,D1,kg,4.97
+P00217,Arugula Organic,D1,kg,6.01
+P00218,Watermelon Local,D1,kg,7.97
+P00219,Eggplant Imported,D1,kg,4.14
+P00220,Cassava Premium,D1,kg,2.81
+P00221,Melon Regular,D1,kg,3.54
+P00222,Grape Regular,D1,kg,7.38
+P00223,Arugula Local,D1,kg,3.22
+P00224,Onion Large,D1,kg,8.63
+P00225,Strawberry Local,D1,kg,2.56
+P00226,Zucchini Organic,D1,kg,4.76
+P00227,Beetroot Small,D1,kg,9.49
+P00228,Pineapple Small,D1,kg,5.0
+P00229,Cucumber Premium,D1,kg,4.98
+P00230,Strawberry Hydroponic,D1,kg,2.78
+P00231,Avocado Hydroponic,D1,kg,5.06
+P00232,Bell Pepper Small,D1,kg,3.7
+P00233,Okra Small,D1,kg,6.52
+P00234,Potato Organic,D1,kg,4.41
+P00235,Apple Imported,D1,kg,2.7
+P00236,Chayote Local,D1,kg,5.17
+P00237,Garlic Local,D1,kg,5.44
+P00238,Mango Regular,D1,kg,4.35
+P00239,Orange Imported,D1,kg,4.2
+P00240,Kale Regular,D1,kg,5.07
+P00241,Pear Organic,D1,kg,3.79
+P00242,Banana Large,D1,kg,2.29
+P00243,Lemon Premium,D1,kg,9.55
+P00244,Apple Premium,D1,kg,6.87
+P00245,Mango Imported,D1,kg,3.81
+P00246,Zucchini Small,D1,kg,3.01
+P00247,Broccoli Imported,D1,kg,7.09
+P00248,Kale Imported,D1,kg,1.76
+P00249,Cabbage Local,D1,kg,5.06
+P00250,Melon Premium,D1,kg,5.06
+P00251,Cassava Organic,D1,kg,3.29
+P00252,Guava Hydroponic,D1,kg,3.64
+P00253,Garlic Regular,D1,kg,5.22
+P00254,Chayote Organic,D1,kg,3.33
+P00255,Grape Premium,D1,kg,3.85
+P00256,Broccoli Organic,D1,kg,7.09
+P00257,Mango Local,D1,kg,4.47
+P00258,Spinach Large,D1,kg,2.34
+P00259,Pineapple Organic,D1,kg,5.47
+P00260,Ginger Premium,D1,kg,5.14
+P00261,Lettuce Regular,D1,kg,7.18
+P00262,Lettuce Large,D1,kg,4.36
+P00263,Strawberry Small,D1,kg,6.09
+P00264,Watermelon Large,D1,kg,8.77
+P00265,Arugula Regular,D1,kg,2.41
+P00266,Apple Local,D1,kg,4.21
+P00267,Beetroot Hydroponic,D1,kg,6.36
+P00268,Eggplant Large,D1,kg,7.05
+P00269,Pumpkin Large,D1,kg,5.44
+P00270,Banana Hydroponic,D1,kg,2.73
+P00271,Papaya Hydroponic,D1,kg,8.74
+P00272,Bell Pepper Regular,D1,kg,6.87
+P00273,Lemon Local,D1,kg,6.12
+P00274,Bell Pepper Premium,D1,kg,1.69
+P00275,Garlic Premium,D1,kg,2.74
+P00276,Beetroot Regular,D1,kg,2.71
+P00277,Melon Organic,D1,kg,7.8
+P00278,Papaya Premium,D1,kg,4.6
+P00279,Guava Local,D1,kg,4.67
+P00280,Tomato Large,D1,kg,4.92
+P00281,Strawberry Regular,D1,kg,10.92
+P00282,Kiwi Large,D1,kg,6.88
+P00283,Watermelon Regular,D1,kg,2.93
+P00284,Kale Local,D1,kg,6.79
+P00285,Cucumber Regular,D1,kg,3.5
+P00286,Papaya Organic,D1,kg,2.92
+P00287,Guava Large,D1,kg,5.12
+P00288,Mushroom Local,D1,kg,6.16
+P00289,Passion Fruit Imported,D1,kg,9.9
+P00290,Zucchini Large,D1,kg,7.77
+P00291,Cassava Small,D1,kg,8.07
+P00292,Lemon Hydroponic,D1,kg,3.36
+P00293,Passion Fruit Hydroponic,D1,kg,4.79
+P00294,Sweet Potato Large,D1,kg,4.46
+P00295,Sweet Potato Hydroponic,D1,kg,4.13
+P00296,Strawberry Premium,D1,kg,6.32
+P00297,Mango Hydroponic,D1,kg,10.42
+P00298,Zucchini Hydroponic,D1,kg,5.9
+P00299,Cassava Regular,D1,kg,4.18
+P00300,Watermelon Premium,D1,kg,6.04
+P00301,Sweet Potato Small,D1,kg,6.23
+P00302,Papaya Small,D1,kg,3.98
+P00303,Okra Regular,D1,kg,6.23
+P00304,Eggplant Organic,D1,kg,4.43
+P00305,Carrot Imported,D1,kg,8.4
+P00306,Cucumber Large,D1,kg,7.17
+P00307,Melon Imported,D1,kg,2.78
+P00308,Arugula Premium,D1,kg,9.44
+P00309,Apple Regular,D1,kg,6.23
+P00310,Potato Small,D1,kg,3.41
+P00311,Cassava Large,D1,kg,5.19
+P00312,Papaya Imported,D1,kg,6.74
+P00313,Avocado Small,D1,kg,5.32
+P00314,Pumpkin Hydroponic,D1,kg,4.34
+P00315,Ginger Local,D1,kg,4.26
+P00316,Ginger Organic,D1,kg,6.23
+P00317,Passion Fruit Regular,D1,kg,8.13
+P00318,Orange Local,D1,kg,4.32
+P00319,Carrot Premium,D1,kg,4.75
+P00320,Cauliflower Hydroponic,D1,kg,3.69
+P00321,Detergent Family,D2,unit,16.12
+P00322,Salt 1L,D2,unit,26.33
+P00323,Soap 2kg,D2,unit,20.02
+P00324,Cereal 2kg,D2,unit,6.37
+P00325,Rice Family,D2,unit,9.03
+P00326,Pasta 1kg,D2,unit,13.94
+P00327,Coffee Light,D2,unit,13.76
+P00328,Dried Fruit Whole,D2,unit,26.43
+P00329,Sparkling Water Gourmet,D2,unit,13.63
+P00330,Nuts Whole,D2,unit,18.02
+P00331,Soap 2L,D2,unit,20.81
+P00332,Canned Peas Value,D2,unit,14.94
+P00333,Wine 250g,D2,unit,9.96
+P00334,Detergent 500g,D2,unit,8.68
+P00335,Soap 1L,D2,unit,5.66
+P00336,Baby Food 250g,D2,unit,10.16
+P00337,Sparkling Water 1L,D2,unit,10.05
+P00338,Crackers 2L,D2,unit,18.96
+P00339,Canned Peas Light,D2,unit,14.95
+P00340,Soda Light,D2,unit,14.96
+P00341,Toilet Paper 500g,D2,unit,16.97
+P00342,Soybean Oil Whole,D2,unit,17.72
+P00343,Shampoo 500g,D2,unit,16.7
+P00344,Detergent 350ml,D2,unit,5.38
+P00345,Canned Corn 250g,D2,unit,10.34
+P00346,Detergent 1L,D2,unit,7.57
+P00347,Rice Value,D2,unit,7.43
+P00348,Shampoo Family,D2,unit,40.7
+P00349,Juice 250g,D2,unit,7.11
+P00350,Tomato Sauce 500g,D2,unit,10.72
+P00351,Canned Peas 250g,D2,unit,11.75
+P00352,Spices 1kg,D2,unit,11.29
+P00353,Tomato Sauce Light,D2,unit,16.04
+P00354,Canned Corn 2kg,D2,unit,8.08
+P00355,Cookies Family,D2,unit,9.51
+P00356,Pet Food 350ml,D2,unit,13.18
+P00357,Soybean Oil 1L,D2,unit,6.52
+P00358,Honey Light,D2,unit,9.84
+P00359,Spices Gourmet,D2,unit,15.55
+P00360,Oats 350ml,D2,unit,46.98
+P00361,Olive Oil 250g,D2,unit,4.46
+P00362,Canned Peas 1kg,D2,unit,11.37
+P00363,Paper Towel Family,D2,unit,12.69
+P00364,Jam Gourmet,D2,unit,13.7
+P00365,Canned Corn 500g,D2,unit,11.37
+P00366,Soap Value,D2,unit,15.37
+P00367,Chips Whole,D2,unit,14.29
+P00368,Cookies 1L,D2,unit,15.06
+P00369,Honey Pack 6,D2,unit,15.95
+P00370,Detergent Light,D2,unit,5.61
+P00371,Soap 350ml,D2,unit,9.01
+P00372,Crackers Value,D2,unit,13.51
+P00373,Flour 350ml,D2,unit,17.96
+P00374,Dried Fruit 350ml,D2,unit,6.67
+P00375,Juice Pack 6,D2,unit,13.45
+P00376,Vinegar 500g,D2,unit,8.63
+P00377,Rice 500g,D2,unit,20.95
+P00378,Soybean Oil 1kg,D2,unit,5.64
+P00379,Sugar Whole,D2,unit,4.16
+P00380,Coffee Gourmet,D2,unit,9.21
+P00381,Pet Food 2L,D2,unit,5.91
+P00382,Salt 500g,D2,unit,15.84
+P00383,Detergent 250g,D2,unit,10.33
+P00384,Nuts 250g,D2,unit,8.45
+P00385,Soap Pack 6,D2,unit,14.32
+P00386,Peanut Butter Pack 6,D2,unit,21.53
+P00387,Pasta Gourmet,D2,unit,15.97
+P00388,Detergent 1kg,D2,unit,28.85
+P00389,Tomato Sauce Pack 6,D2,unit,8.36
+P00390,Beans Family,D2,unit,9.14
+P00391,Rice Light,D2,unit,17.32
+P00392,Pet Food Family,D2,unit,7.46
+P00393,Coffee 500g,D2,unit,6.97
+P00394,Paper Towel 250g,D2,unit,11.02
+P00395,Soybean Oil 2L,D2,unit,10.56
+P00396,Soda Pack 6,D2,unit,15.51
+P00397,Baby Food 1kg,D2,unit,13.07
+P00398,Tea Whole,D2,unit,12.49
+P00399,Oats Family,D2,unit,19.33
+P00400,Tea 1kg,D2,unit,9.62
+P00401,Dried Fruit Pack 6,D2,unit,7.49
+P00402,Honey Value,D2,unit,25.56
+P00403,Flour 2kg,D2,unit,6.98
+P00404,Nuts Light,D2,unit,12.48
+P00405,Salt Pack 6,D2,unit,17.58
+P00406,Peanut Butter Whole,D2,unit,4.83
+P00407,Pet Food Whole,D2,unit,7.78
+P00408,Cereal Pack 6,D2,unit,11.59
+P00409,Popcorn 2L,D2,unit,12.17
+P00410,Detergent Whole,D2,unit,6.54
+P00411,Sugar Pack 6,D2,unit,16.28
+P00412,Baby Food 1L,D2,unit,12.86
+P00413,Coffee Pack 6,D2,unit,9.41
+P00414,Canned Peas Pack 6,D2,unit,9.74
+P00415,Paper Towel Whole,D2,unit,13.23
+P00416,Paper Towel Value,D2,unit,8.92
+P00417,Wine Value,D2,unit,19.03
+P00418,Cereal 2L,D2,unit,10.26
+P00419,Popcorn 350ml,D2,unit,11.45
+P00420,Peanut Butter 250g,D2,unit,9.14
+P00421,Beer 350ml,D2,unit,3.83
+P00422,Soybean Oil Pack 6,D2,unit,11.76
+P00423,Sugar 250g,D2,unit,12.42
+P00424,Soap Family,D2,unit,17.5
+P00425,Pet Food 2kg,D2,unit,10.48
+P00426,Pasta Whole,D2,unit,8.38
+P00427,Tea Pack 6,D2,unit,6.83
+P00428,Beans Value,D2,unit,11.9
+P00429,Wine 350ml,D2,unit,12.08
+P00430,Detergent 2kg,D2,unit,16.56
+P00431,Flour 1kg,D2,unit,9.83
+P00432,Sugar Value,D2,unit,11.33
+P00433,Popcorn 250g,D2,unit,12.66
+P00434,Vinegar Value,D2,unit,31.82
+P00435,Chips 350ml,D2,unit,15.21
+P00436,Paper Towel 2L,D2,unit,24.22
+P00437,Soybean Oil Family,D2,unit,5.86
+P00438,Jam 250g,D2,unit,11.81
+P00439,Olive Oil Light,D2,unit,14.82
+P00440,Oats Whole,D2,unit,18.18
+P00441,Oats Light,D2,unit,17.6
+P00442,Nuts 1L,D2,unit,14.03
+P00443,Flour Value,D2,unit,18.07
+P00444,Rice 2L,D2,unit,14.5
+P00445,Pasta Pack 6,D2,unit,15.24
+P00446,Soap 500g,D2,unit,16.89
+P00447,Soybean Oil Value,D2,unit,10.81
+P00448,Cookies 2kg,D2,unit,6.66
+P00449,Vinegar 2L,D2,unit,14.73
+P00450,Jam Family,D2,unit,13.14
+P00451,Rice Whole,D2,unit,10.24
+P00452,Pasta 250g,D2,unit,14.41
+P00453,Dried Fruit 250g,D2,unit,8.22
+P00454,Oats 1kg,D2,unit,4.91
+P00455,Soap 250g,D2,unit,7.24
+P00456,Baby Food Light,D2,unit,16.87
+P00457,Paper Towel 1kg,D2,unit,6.56
+P00458,Chips Family,D2,unit,20.35
+P00459,Pasta Value,D2,unit,20.31
+P00460,Toilet Paper 1L,D2,unit,25.53
+P00461,Beer 2L,D2,unit,10.5
+P00462,Beer 250g,D2,unit,14.04
+P00463,Jam Whole,D2,unit,11.29
+P00464,Chocolate Bar 1kg,D2,unit,8.57
+P00465,Vinegar 350ml,D2,unit,10.3
+P00466,Peanut Butter 500g,D2,unit,5.96
+P00467,Chocolate Bar Gourmet,D2,unit,9.31
+P00468,Coffee Value,D2,unit,8.03
+P00469,Sugar 2L,D2,unit,13.45
+P00470,Coffee Whole,D2,unit,3.71
+P00471,Dried Fruit 1kg,D2,unit,6.73
+P00472,Cereal Whole,D2,unit,17.7
+P00473,Oats 250g,D2,unit,9.69
+P00474,Wine 2kg,D2,unit,15.55
+P00475,Spices 500g,D2,unit,11.03
+P00476,Baby Food 2L,D2,unit,3.79
+P00477,Granola 1L,D2,unit,13.65
+P00478,Baby Food Whole,D2,unit,11.39
+P00479,Baby Food 350ml,D2,unit,9.26
+P00480,Juice 500g,D2,unit,18.46
+P00481,Pasta 2kg,D2,unit,10.48
+P00482,Beer Family,D2,unit,20.93
+P00483,Shampoo Whole,D2,unit,11.84
+P00484,Chips 1kg,D2,unit,9.91
+P00485,Flour Whole,D2,unit,7.29
+P00486,Vinegar Family,D2,unit,21.63
+P00487,Beans Gourmet,D2,unit,11.38
+P00488,Granola 500g,D2,unit,8.56
+P00489,Toilet Paper 350ml,D2,unit,33.98
+P00490,Soybean Oil Gourmet,D2,unit,14.58
+P00491,Soda Value,D2,unit,12.86
+P00492,Crackers Family,D2,unit,17.01
+P00493,Olive Oil Value,D2,unit,11.49
+P00494,Soap Whole,D2,unit,6.82
+P00495,Sparkling Water Value,D2,unit,4.89
+P00496,Crackers 1kg,D2,unit,7.76
+P00497,Soda Family,D2,unit,18.02
+P00498,Sugar 1L,D2,unit,12.12
+P00499,Juice Family,D2,unit,7.22
+P00500,Vinegar 250g,D2,unit,21.0
+P00501,Beer Value,D2,unit,5.4
+P00502,Coffee 350ml,D2,unit,7.21
+P00503,Oats 500g,D2,unit,15.07
+P00504,Olive Oil Pack 6,D2,unit,11.66
+P00505,Popcorn Gourmet,D2,unit,19.19
+P00506,Granola Family,D2,unit,6.42
+P00507,Beer Whole,D2,unit,11.39
+P00508,Paper Towel 350ml,D2,unit,14.96
+P00509,Vinegar Pack 6,D2,unit,30.9
+P00510,Wine Light,D2,unit,20.6
+P00511,Rice Pack 6,D2,unit,11.11
+P00512,Nuts Value,D2,unit,9.26
+P00513,Crackers 1L,D2,unit,7.57
+P00514,Cookies 500g,D2,unit,12.6
+P00515,Pet Food Gourmet,D2,unit,8.2
+P00516,Nuts 2kg,D2,unit,17.21
+P00517,Pet Food 1L,D2,unit,9.24
+P00518,Jam 2L,D2,unit,13.03
+P00519,Soybean Oil 350ml,D2,unit,5.83
+P00520,Soap Light,D2,unit,9.8
+P00521,Sparkling Water 500g,D2,unit,17.62
+P00522,Baby Food Family,D2,unit,11.16
+P00523,Olive Oil 2L,D2,unit,12.74
+P00524,Soda 2L,D2,unit,8.56
+P00525,Cereal 1L,D2,unit,12.39
+P00526,Cereal 1kg,D2,unit,5.23
+P00527,Soda 2kg,D2,unit,13.58
+P00528,Wine Family,D2,unit,9.74
+P00529,Flour Pack 6,D2,unit,15.51
+P00530,Chips 2kg,D2,unit,14.5
+P00531,Spices Light,D2,unit,10.03
+P00532,Popcorn 1L,D2,unit,14.06
+P00533,Baby Food Gourmet,D2,unit,7.59
+P00534,Sugar Light,D2,unit,14.61
+P00535,Canned Peas 350ml,D2,unit,20.7
+P00536,Soap Gourmet,D2,unit,5.59
+P00537,Granola Whole,D2,unit,8.84
+P00538,Peanut Butter 2kg,D2,unit,8.67
+P00539,Granola 250g,D2,unit,19.52
+P00540,Chocolate Bar 1L,D2,unit,15.43
+P00541,Chocolate Bar Value,D2,unit,14.34
+P00542,Beer 1kg,D2,unit,8.59
+P00543,Pasta Light,D2,unit,11.12
+P00544,Popcorn Whole,D2,unit,15.96
+P00545,Oats 2kg,D2,unit,9.01
+P00546,Cereal Value,D2,unit,7.54
+P00547,Toilet Paper Pack 6,D2,unit,3.57
+P00548,Olive Oil 2kg,D2,unit,14.68
+P00549,Flour 1L,D2,unit,11.09
+P00550,Shampoo Gourmet,D2,unit,13.77
+P00551,Pasta Family,D2,unit,7.6
+P00552,Honey 1kg,D2,unit,25.85
+P00553,Honey Family,D2,unit,11.57
+P00554,Salt Whole,D2,unit,7.91
+P00555,Granola Pack 6,D2,unit,15.19
+P00556,Honey 350ml,D2,unit,13.3
+P00557,Peanut Butter 1kg,D2,unit,5.3
+P00558,Chocolate Bar 500g,D2,unit,8.78
+P00559,Olive Oil 1kg,D2,unit,16.29
+P00560,Spices 350ml,D2,unit,11.28
+P00561,Pet Food 250g,D2,unit,8.66
+P00562,Toilet Paper 1kg,D2,unit,18.48
+P00563,Sparkling Water 1kg,D2,unit,10.35
+P00564,Chocolate Bar Whole,D2,unit,10.93
+P00565,Juice 1L,D2,unit,16.96
+P00566,Canned Corn Family,D2,unit,10.53
+P00567,Oats 2L,D2,unit,10.61
+P00568,Flour Gourmet,D2,unit,4.35
+P00569,Soybean Oil Light,D2,unit,10.21
+P00570,Rice 350ml,D2,unit,12.26
+P00571,Nuts 2L,D2,unit,8.64
+P00572,Sparkling Water Family,D2,unit,5.85
+P00573,Flour 2L,D2,unit,10.89
+P00574,Dried Fruit 2kg,D2,unit,17.32
+P00575,Baby Food 500g,D2,unit,7.47
+P00576,Canned Corn 1kg,D2,unit,13.51
+P00577,Granola 2L,D2,unit,4.44
+P00578,Salt 1kg,D2,unit,23.41
+P00579,Toilet Paper 2L,D2,unit,15.83
+P00580,Tomato Sauce Value,D2,unit,4.85
+P00581,Honey Gourmet,D2,unit,13.96
+P00582,Tomato Sauce 1kg,D2,unit,24.02
+P00583,Crackers Pack 6,D2,unit,10.52
+P00584,Nuts Pack 6,D2,unit,4.07
+P00585,Pasta 500g,D2,unit,9.78
+P00586,Beans Light,D2,unit,11.57
+P00587,Toilet Paper Family,D2,unit,9.13
+P00588,Crackers Whole,D2,unit,5.87
+P00589,Shampoo 1L,D2,unit,8.64
+P00590,Canned Corn Light,D2,unit,13.02
+P00591,Granola 2kg,D2,unit,19.84
+P00592,Chips 250g,D2,unit,7.96
+P00593,Crackers 350ml,D2,unit,13.32
+P00594,Nuts 500g,D2,unit,7.98
+P00595,Tomato Sauce Whole,D2,unit,13.62
+P00596,Rice Gourmet,D2,unit,10.47
+P00597,Shampoo 250g,D2,unit,23.06
+P00598,Beans 1kg,D2,unit,17.0
+P00599,Paper Towel 2kg,D2,unit,7.68
+P00600,Toilet Paper 250g,D2,unit,19.8
+P00601,Canned Peas 2kg,D2,unit,25.21
+P00602,Soda 250g,D2,unit,22.15
+P00603,Tea 1L,D2,unit,7.33
+P00604,Wine 500g,D2,unit,6.16
+P00605,Soap 1kg,D2,unit,14.03
+P00606,Beer 1L,D2,unit,23.85
+P00607,Canned Corn 2L,D2,unit,14.09
+P00608,Jam 2kg,D2,unit,7.49
+P00609,Tomato Sauce 2kg,D2,unit,19.53
+P00610,Beans 2kg,D2,unit,4.86
+P00611,Dried Fruit Gourmet,D2,unit,9.59
+P00612,Cookies Pack 6,D2,unit,10.39
+P00613,Baby Food Value,D2,unit,22.79
+P00614,Peanut Butter Family,D2,unit,7.5
+P00615,Toilet Paper Whole,D2,unit,11.74
+P00616,Canned Peas Whole,D2,unit,13.3
+P00617,Detergent Pack 6,D2,unit,8.58
+P00618,Vinegar Light,D2,unit,13.23
+P00619,Dried Fruit 500g,D2,unit,16.43
+P00620,Coffee Family,D2,unit,23.34
+P00621,Tomato Sauce 250g,D2,unit,14.91
+P00622,Soybean Oil 250g,D2,unit,7.14
+P00623,Dried Fruit 1L,D2,unit,20.21
+P00624,Cookies 1kg,D2,unit,14.0
+P00625,Spices Family,D2,unit,8.64
+P00626,Cookies Whole,D2,unit,15.95
+P00627,Shampoo 1kg,D2,unit,24.9
+P00628,Granola 350ml,D2,unit,16.1
+P00629,Coffee 250g,D2,unit,9.81
+P00630,Shampoo Light,D2,unit,14.14
+P00631,Olive Oil Whole,D2,unit,10.56
+P00632,Nuts 1kg,D2,unit,5.52
+P00633,Soda Gourmet,D2,unit,5.53
+P00634,Cookies Value,D2,unit,11.44
+P00635,Vinegar 1kg,D2,unit,7.12
+P00636,Cereal 500g,D2,unit,24.89
+P00637,Juice 350ml,D2,unit,7.43
+P00638,Toilet Paper Light,D2,unit,7.89
+P00639,Canned Corn Gourmet,D2,unit,7.91
+P00640,Olive Oil 1L,D2,unit,10.62
+P00641,Oats Value,D2,unit,10.57
+P00642,Baby Food 2kg,D2,unit,7.8
+P00643,Jam 1kg,D2,unit,8.72
+P00644,Flour 500g,D2,unit,10.02
+P00645,Olive Oil 500g,D2,unit,10.07
+P00646,Pet Food Light,D2,unit,10.26
+P00647,Shampoo Value,D2,unit,10.23
+P00648,Crackers Light,D2,unit,14.85
+P00649,Jam 500g,D2,unit,18.09
+P00650,Tomato Sauce Family,D2,unit,8.64
+P00651,Cereal Family,D2,unit,13.33
+P00652,Juice Whole,D2,unit,8.82
+P00653,Tea Value,D2,unit,10.21
+P00654,Sugar 1kg,D2,unit,14.74
+P00655,Canned Corn 1L,D2,unit,17.59
+P00656,Peanut Butter 1L,D2,unit,14.45
+P00657,Canned Peas 1L,D2,unit,11.62
+P00658,Juice 1kg,D2,unit,12.23
+P00659,Granola Light,D2,unit,6.38
+P00660,Salt Value,D2,unit,15.83
+P00661,Sparkling Water Whole,D2,unit,9.02
+P00662,Canned Corn Value,D2,unit,17.84
+P00663,Cookies Gourmet,D2,unit,13.9
+P00664,Flour 250g,D2,unit,17.84
+P00665,Detergent 2L,D2,unit,8.73
+P00666,Peanut Butter 2L,D2,unit,15.89
+P00667,Sparkling Water Pack 6,D2,unit,10.36
+P00668,Beans Pack 6,D2,unit,7.11
+P00669,Chocolate Bar Pack 6,D2,unit,8.72
+P00670,Salt 350ml,D2,unit,5.73
+P00671,Jam Light,D2,unit,5.67
+P00672,Pet Food 500g,D2,unit,13.86
+P00673,Salt Gourmet,D2,unit,12.58
+P00674,Beans 250g,D2,unit,15.89
+P00675,Granola Gourmet,D2,unit,14.69
+P00676,Shampoo 2L,D2,unit,11.8
+P00677,Paper Towel Gourmet,D2,unit,7.54
+P00678,Cereal 350ml,D2,unit,11.43
+P00679,Nuts Gourmet,D2,unit,7.61
+P00680,Tea Gourmet,D2,unit,7.35
+P00681,Vinegar 2kg,D2,unit,16.34
+P00682,Popcorn 500g,D2,unit,5.44
+P00683,Chips Light,D2,unit,26.65
+P00684,Jam Pack 6,D2,unit,15.34
+P00685,Jam 350ml,D2,unit,4.48
+P00686,Oats 1L,D2,unit,9.81
+P00687,Cereal 250g,D2,unit,5.45
+P00688,Wine 2L,D2,unit,19.45
+P00689,Honey 2L,D2,unit,9.06
+P00690,Coffee 2L,D2,unit,18.12
+P00691,Chips 1L,D2,unit,6.95
+P00692,Pet Food 1kg,D2,unit,16.04
+P00693,Spices Pack 6,D2,unit,7.1
+P00694,Spices 250g,D2,unit,25.06
+P00695,Spices Whole,D2,unit,17.05
+P00696,Canned Peas 500g,D2,unit,17.16
+P00697,Sugar 2kg,D2,unit,6.62
+P00698,Chocolate Bar Family,D2,unit,4.77
+P00699,Coffee 1L,D2,unit,6.92
+P00700,Sparkling Water 2L,D2,unit,8.2
+P00701,Cookies Light,D2,unit,13.23
+P00702,Tea 500g,D2,unit,23.62
+P00703,Chips Gourmet,D2,unit,9.69
+P00704,Crackers 250g,D2,unit,6.99
+P00705,Honey Whole,D2,unit,12.83
+P00706,Dried Fruit Light,D2,unit,8.22
+P00707,Vinegar Gourmet,D2,unit,21.58
+P00708,Beer Light,D2,unit,15.18
+P00709,Spices Value,D2,unit,4.16
+P00710,Sparkling Water 2kg,D2,unit,18.26
+P00711,Canned Peas 2L,D2,unit,11.02
+P00712,Honey 500g,D2,unit,54.49
+P00713,Soda 1kg,D2,unit,10.5
+P00714,Popcorn 2kg,D2,unit,10.67
+P00715,Spices 1L,D2,unit,9.84
+P00716,Paper Towel 500g,D2,unit,5.96
+P00717,Beans 500g,D2,unit,31.98
+P00718,Detergent Gourmet,D2,unit,6.07
+P00719,Tea 2kg,D2,unit,11.34
+P00720,Shampoo 350ml,D2,unit,6.21
+P00721,Coffee 1kg,D2,unit,5.73
+P00722,Vinegar 1L,D2,unit,32.42
+P00723,Shampoo Pack 6,D2,unit,8.39
+P00724,Beans 350ml,D2,unit,13.82
+P00725,Toilet Paper Gourmet,D2,unit,10.48
+P00726,Canned Corn 350ml,D2,unit,21.24
+P00727,Chocolate Bar 2L,D2,unit,9.75
+P00728,Sparkling Water 250g,D2,unit,9.72
+P00729,Dried Fruit Family,D2,unit,9.41
+P00730,Tomato Sauce Gourmet,D2,unit,10.47
+P00731,Paper Towel Light,D2,unit,33.19
+P00732,Tomato Sauce 2L,D2,unit,4.7
+P00733,Sugar 500g,D2,unit,16.74
+P00734,Soybean Oil 2kg,D2,unit,15.55
+P00735,Flour Light,D2,unit,8.18
+P00736,Rice 1L,D2,unit,10.72
+P00737,Cookies 350ml,D2,unit,16.16
+P00738,Olive Oil 350ml,D2,unit,30.71
+P00739,Chips 2L,D2,unit,12.98
+P00740,Peanut Butter Value,D2,unit,10.8
+P00741,Cookies 2L,D2,unit,10.27
+P00742,Popcorn Light,D2,unit,14.88
+P00743,Toilet Paper 2kg,D2,unit,13.03
+P00744,Canned Peas Family,D2,unit,8.0
+P00745,Salt Light,D2,unit,11.99
+P00746,Canned Corn Whole,D2,unit,22.57
+P00747,Beer Gourmet,D2,unit,5.77
+P00748,Juice 2kg,D2,unit,12.56
+P00749,Sparkling Water 350ml,D2,unit,15.01
+P00750,Chips Pack 6,D2,unit,16.44
+P00751,Baby Food Pack 6,D2,unit,7.28
+P00752,Wine 1kg,D2,unit,10.66
+P00753,Popcorn Family,D2,unit,11.69
+P00754,Granola Value,D2,unit,21.25
+P00755,Honey 1L,D2,unit,5.05
+P00756,Popcorn Value,D2,unit,9.9
+P00757,Chocolate Bar 350ml,D2,unit,10.95
+P00758,Rice 1kg,D2,unit,23.6
+P00759,Wine 1L,D2,unit,5.68
+P00760,Sugar 350ml,D2,unit,4.86
+P00761,Jam 1L,D2,unit,7.53
+P00762,Dried Fruit Value,D2,unit,14.75
+P00763,Wine Whole,D2,unit,16.43
+P00764,Salt 2L,D2,unit,6.82
+P00765,Soda 350ml,D2,unit,29.65
+P00766,Beer Pack 6,D2,unit,19.34
+P00767,Tea 2L,D2,unit,7.65
+P00768,Chips 500g,D2,unit,9.92
+P00769,Sugar Gourmet,D2,unit,33.81
+P00770,Paper Towel 1L,D2,unit,12.77
+P00771,Granola 1kg,D2,unit,12.87
+P00772,Pasta 2L,D2,unit,11.44
+P00773,Juice Value,D2,unit,14.05
+P00774,Wine Pack 6,D2,unit,21.41
+P00775,Oats Pack 6,D2,unit,24.99
+P00776,Juice 2L,D2,unit,12.98
+P00777,Canned Peas Gourmet,D2,unit,15.04
+P00778,Popcorn Pack 6,D2,unit,6.23
+P00779,Tea 250g,D2,unit,14.75
+P00780,Beans 1L,D2,unit,16.61
+P00781,Juice Light,D2,unit,5.56
+P00782,Pasta 350ml,D2,unit,14.61
+P00783,Beer 500g,D2,unit,11.58
+P00784,Tomato Sauce 1L,D2,unit,10.92
+P00785,Nuts Family,D2,unit,8.85
+P00786,Crackers 2kg,D2,unit,16.37
+P00787,Chocolate Bar 2kg,D2,unit,22.49
+P00788,Rice 250g,D2,unit,18.71
+P00789,Spices 2kg,D2,unit,12.8
+P00790,Tea Family,D2,unit,10.53
+P00791,Oats Gourmet,D2,unit,12.17
+P00792,Nuts 350ml,D2,unit,21.06
+P00793,Beer 2kg,D2,unit,10.2
+P00794,Salt Family,D2,unit,22.39
+P00795,Beans Whole,D2,unit,10.89
+P00796,Dried Fruit 2L,D2,unit,3.88
+P00797,Peanut Butter 350ml,D2,unit,18.43
+P00798,Soybean Oil 500g,D2,unit,7.58
+P00799,Pasta 1L,D2,unit,5.68
+P00800,Peanut Butter Light,D2,unit,6.68
+P00801,Flour Family,D2,unit,21.89
+P00802,Jam Value,D2,unit,26.85
+P00803,Crackers 500g,D2,unit,9.82
+P00804,Toilet Paper Value,D2,unit,4.77
+P00805,Salt 250g,D2,unit,6.58
+P00806,Paper Towel Pack 6,D2,unit,9.38
+P00807,Crackers Gourmet,D2,unit,6.76
+P00808,Honey 2kg,D2,unit,16.35
+P00809,Detergent Value,D2,unit,11.7
+P00810,Beans 2L,D2,unit,22.15
+P00811,Sparkling Water Light,D2,unit,15.11
+P00812,Rice 2kg,D2,unit,12.34
+P00813,Vinegar Whole,D2,unit,13.42
+P00814,Pet Food Value,D2,unit,9.47
+P00815,Cereal Gourmet,D2,unit,11.4
+P00816,Olive Oil Gourmet,D2,unit,20.12
+P00817,Honey 250g,D2,unit,25.71
+P00818,Cookies 250g,D2,unit,13.94
+P00819,Wine Gourmet,D2,unit,9.15
+P00820,Sugar Family,D2,unit,15.24
+P00821,Peanut Butter Gourmet,D2,unit,8.9
+P00822,Pet Food Pack 6,D2,unit,9.73
+P00823,Popcorn 1kg,D2,unit,8.9
+P00824,Tomato Sauce 350ml,D2,unit,11.61
+P00825,Soda Whole,D2,unit,12.9
+P00826,Tea Light,D2,unit,8.95
+P00827,Soda 1L,D2,unit,14.7
+P00828,Chips Value,D2,unit,4.23
+P00829,Chocolate Bar 250g,D2,unit,6.91
+P00830,Soda 500g,D2,unit,6.8
+P00831,Juice Gourmet,D2,unit,10.06
+P00832,Spices 2L,D2,unit,8.95
+P00833,Chocolate Bar Light,D2,unit,13.04
+P00834,Shampoo 2kg,D2,unit,20.31
+P00835,Olive Oil Family,D2,unit,15.22
+P00836,Tea 350ml,D2,unit,13.47
+P00837,Coffee 2kg,D2,unit,7.74
+P00838,Salt 2kg,D2,unit,12.48
+P00839,Cereal Light,D2,unit,4.87
+P00840,Canned Corn Pack 6,D2,unit,15.67
+P00841,Beef Rump Seasoned,D3,kg,22.45
+P00842,Beef Tenderloin Marinated,D3,kg,33.62
+P00843,Beef Sirloin Thin Cut,D3,kg,24.78
+P00844,Chicken Breast Frozen,D3,kg,23.61
+P00845,Ground Beef Value Pack,D3,kg,21.23
+P00846,Beef Tenderloin Seasoned,D3,kg,47.82
+P00847,Ground Beef Seasoned,D3,kg,18.2
+P00848,Ground Beef Thick Cut,D3,kg,68.5
+P00849,Beef Rump Premium,D3,kg,40.1
+P00850,Flank Steak Thick Cut,D3,kg,29.79
+P00851,Brisket Thick Cut,D3,kg,17.92
+P00852,Chicken Wings Marinated,D3,kg,24.12
+P00853,Chicken Wings Value Pack,D3,kg,39.53
+P00854,Beef Sirloin Seasoned,D3,kg,35.24
+P00855,Chicken Wings Boneless,D3,kg,42.22
+P00856,Beef Ribs Thick Cut,D3,kg,60.64
+P00857,Sausage Premium,D3,kg,24.66
+P00858,Chicken Breast Seasoned,D3,kg,45.42
+P00859,Beef Tenderloin Value Pack,D3,kg,39.27
+P00860,Pork Loin Value Pack,D3,kg,83.5
+P00861,Sausage Thick Cut,D3,kg,26.61
+P00862,Beef Sirloin Premium,D3,kg,79.14
+P00863,Chicken Thigh Frozen,D3,kg,22.05
+P00864,Chicken Wings Organic,D3,kg,21.52
+P00865,Flank Steak Seasoned,D3,kg,53.82
+P00866,Lamb Leg Boneless,D3,kg,30.87
+P00867,Beef Sirloin Value Pack,D3,kg,30.78
+P00868,Pork Ribs Fresh,D3,kg,33.61
+P00869,Beef Ribs Organic,D3,kg,42.28
+P00870,Chicken Thigh Value Pack,D3,kg,18.08
+P00871,Beef Rump Value Pack,D3,kg,35.95
+P00872,Beef Tenderloin Boneless,D3,kg,38.71
+P00873,Ground Beef Marinated,D3,kg,16.95
+P00874,Lamb Leg Organic,D3,kg,25.42
+P00875,Lamb Leg Thin Cut,D3,kg,17.1
+P00876,Pork Loin Thin Cut,D3,kg,24.16
+P00877,Sausage Fresh,D3,kg,29.6
+P00878,Beef Ribs Frozen,D3,kg,32.77
+P00879,Chicken Wings Thin Cut,D3,kg,19.11
+P00880,Pork Loin Fresh,D3,kg,31.07
+P00881,Brisket Frozen,D3,kg,35.34
+P00882,Beef Rump Organic,D3,kg,49.28
+P00883,Sausage Marinated,D3,kg,28.8
+P00884,Sausage Boneless,D3,kg,27.26
+P00885,Pork Loin Thick Cut,D3,kg,42.04
+P00886,Beef Rump Fresh,D3,kg,15.26
+P00887,Lamb Leg Marinated,D3,kg,31.83
+P00888,Pork Loin Organic,D3,kg,27.35
+P00889,Chicken Thigh Marinated,D3,kg,19.13
+P00890,Chicken Thigh Thin Cut,D3,kg,25.47
+P00891,Ground Beef Boneless,D3,kg,47.69
+P00892,Chicken Thigh Seasoned,D3,kg,79.42
+P00893,Lamb Leg Frozen,D3,kg,29.26
+P00894,Beef Rump Frozen,D3,kg,69.64
+P00895,Chicken Breast Marinated,D3,kg,79.3
+P00896,Flank Steak Organic,D3,kg,26.87
+P00897,Chicken Thigh Fresh,D3,kg,29.94
+P00898,Beef Ribs Boneless,D3,kg,63.84
+P00899,Beef Sirloin Fresh,D3,kg,17.1
+P00900,Brisket Seasoned,D3,kg,45.81
+P00901,Beef Ribs Value Pack,D3,kg,54.47
+P00902,Chicken Wings Thick Cut,D3,kg,127.17
+P00903,Beef Ribs Thin Cut,D3,kg,14.92
+P00904,Beef Tenderloin Premium,D3,kg,27.58
+P00905,Beef Tenderloin Frozen,D3,kg,12.91
+P00906,Pork Loin Frozen,D3,kg,33.47
+P00907,Pork Loin Boneless,D3,kg,32.15
+P00908,Brisket Value Pack,D3,kg,25.75
+P00909,Brisket Boneless,D3,kg,46.97
+P00910,Lamb Leg Seasoned,D3,kg,32.22
+P00911,Chicken Breast Premium,D3,kg,20.48
+P00912,Brisket Fresh,D3,kg,31.14
+P00913,Beef Rump Marinated,D3,kg,18.59
+P00914,Flank Steak Fresh,D3,kg,19.52
+P00915,Pork Ribs Premium,D3,kg,15.93
+P00916,Pork Ribs Marinated,D3,kg,23.76
+P00917,Chicken Breast Boneless,D3,kg,35.1
+P00918,Pork Loin Seasoned,D3,kg,37.22
+P00919,Flank Steak Premium,D3,kg,36.17
+P00920,Pork Ribs Frozen,D3,kg,36.22
+P00921,Pork Loin Marinated,D3,kg,23.65
+P00922,Sausage Frozen,D3,kg,26.61
+P00923,Pork Ribs Value Pack,D3,kg,42.63
+P00924,Chicken Breast Thin Cut,D3,kg,9.88
+P00925,Chicken Breast Organic,D3,kg,25.88
+P00926,Lamb Leg Value Pack,D3,kg,38.56
+P00927,Chicken Wings Seasoned,D3,kg,41.39
+P00928,Sausage Seasoned,D3,kg,59.66
+P00929,Chicken Thigh Organic,D3,kg,19.52
+P00930,Ground Beef Organic,D3,kg,21.91
+P00931,Beef Sirloin Thick Cut,D3,kg,60.93
+P00932,Beef Tenderloin Fresh,D3,kg,26.07
+P00933,Lamb Leg Premium,D3,kg,14.42
+P00934,Chicken Breast Thick Cut,D3,kg,56.4
+P00935,Flank Steak Value Pack,D3,kg,35.99
+P00936,Beef Sirloin Boneless,D3,kg,31.69
+P00937,Sausage Value Pack,D3,kg,8.63
+P00938,Beef Sirloin Frozen,D3,kg,37.6
+P00939,Pork Ribs Organic,D3,kg,31.66
+P00940,Pork Ribs Thick Cut,D3,kg,16.59
+P00941,Beef Tenderloin Thin Cut,D3,kg,20.25
+P00942,Flank Steak Frozen,D3,kg,35.98
+P00943,Beef Ribs Fresh,D3,kg,33.2
+P00944,Pork Loin Premium,D3,kg,20.52
+P00945,Beef Ribs Premium,D3,kg,47.69
+P00946,Brisket Premium,D3,kg,11.57
+P00947,Flank Steak Boneless,D3,kg,14.78
+P00948,Beef Ribs Seasoned,D3,kg,19.77
+P00949,Beef Rump Thick Cut,D3,kg,35.39
+P00950,Chicken Thigh Premium,D3,kg,42.93
+P00951,Beef Tenderloin Thick Cut,D3,kg,33.42
+P00952,Brisket Thin Cut,D3,kg,50.06
+P00953,Chicken Thigh Thick Cut,D3,kg,56.03
+P00954,Beef Ribs Marinated,D3,kg,26.64
+P00955,Pork Ribs Seasoned,D3,kg,13.92
+P00956,Ground Beef Premium,D3,kg,32.43
+P00957,Brisket Organic,D3,kg,21.49
+P00958,Chicken Breast Value Pack,D3,kg,24.93
+P00959,Sausage Thin Cut,D3,kg,17.0
+P00960,Beef Sirloin Organic,D3,kg,24.63
+P00961,Chicken Breast Fresh,D3,kg,19.18
+P00962,Ground Beef Frozen,D3,kg,25.69
+P00963,Beef Sirloin Marinated,D3,kg,46.64
+P00964,Chicken Wings Frozen,D3,kg,43.38
+P00965,Chicken Wings Premium,D3,kg,16.12
+P00966,Flank Steak Thin Cut,D3,kg,15.46
+P00967,Pork Ribs Boneless,D3,kg,85.52
+P00968,Chicken Wings Fresh,D3,kg,48.46
+P00969,Lamb Leg Fresh,D3,kg,39.14
+P00970,Beef Rump Thin Cut,D3,kg,25.74
+P00971,Brisket Marinated,D3,kg,34.9
+P00972,Flank Steak Marinated,D3,kg,46.42
+P00973,Pork Ribs Thin Cut,D3,kg,49.88
+P00974,Chicken Thigh Boneless,D3,kg,50.62
+P00975,Ground Beef Thin Cut,D3,kg,31.5
+P00976,Ground Beef Fresh,D3,kg,23.09
+P00977,Beef Rump Boneless,D3,kg,36.91
+P00978,Sausage Organic,D3,kg,27.22
+P00979,Beef Tenderloin Organic,D3,kg,30.83
+P00980,Lamb Leg Thick Cut,D3,kg,33.56
+P00981,Cream Cheese Light,D4,kg,29.46
+P00982,Brie Local,D4,kg,57.52
+P00983,Mozzarella Fresh,D4,kg,27.5
+P00984,Olives Aged,D4,kg,40.93
+P00985,Bacon Premium,D4,kg,22.03
+P00986,Prosciutto Smoked,D4,kg,37.07
+P00987,Mozzarella Whole,D4,kg,36.18
+P00988,Parmesan Light,D4,kg,35.35
+P00989,Prosciutto Local,D4,kg,38.35
+P00990,Ham Smoked,D4,kg,29.27
+P00991,Gouda Whole,D4,kg,32.4
+P00992,Mozzarella Premium,D4,kg,25.44
+P00993,Bacon Sliced,D4,kg,23.46
+P00994,Bacon Herbed,D4,kg,73.17
+P00995,Mortadella Imported,D4,kg,46.31
+P00996,Brie Sliced,D4,kg,37.39
+P00997,Mozzarella Imported,D4,kg,23.81
+P00998,Smoked Salmon Herbed,D4,kg,18.5
+P00999,Gouda Herbed,D4,kg,66.12
+P01000,Pate Smoked,D4,kg,19.57
+P01001,Parmesan Local,D4,kg,14.32
+P01002,Provolone Whole,D4,kg,39.4
+P01003,Turkey Breast Local,D4,kg,46.62
+P01004,Yogurt Local,D4,kg,28.86
+P01005,Olives Imported,D4,kg,38.31
+P01006,Mozzarella Smoked,D4,kg,20.79
+P01007,Bacon Whole,D4,kg,14.93
+P01008,Butter Light,D4,kg,40.63
+P01009,Pate Imported,D4,kg,55.02
+P01010,Yogurt Whole,D4,kg,25.64
+P01011,Mortadella Sliced,D4,kg,35.05
+P01012,Mortadella Light,D4,kg,34.68
+P01013,Cream Cheese Smoked,D4,kg,31.64
+P01014,Ricotta Light,D4,kg,40.04
+P01015,Turkey Breast Imported,D4,kg,57.17
+P01016,Brie Premium,D4,kg,17.69
+P01017,Brie Imported,D4,kg,40.45
+P01018,Turkey Breast Whole,D4,kg,58.69
+P01019,Smoked Salmon Smoked,D4,kg,29.27
+P01020,Prosciutto Whole,D4,kg,26.79
+P01021,Butter Imported,D4,kg,26.49
+P01022,Parmesan Imported,D4,kg,43.66
+P01023,Pate Herbed,D4,kg,36.19
+P01024,Prosciutto Fresh,D4,kg,64.93
+P01025,Butter Smoked,D4,kg,51.29
+P01026,Ham Imported,D4,kg,45.48
+P01027,Yogurt Sliced,D4,kg,25.4
+P01028,Butter Premium,D4,kg,33.4
+P01029,Cream Cheese Imported,D4,kg,29.58
+P01030,Provolone Sliced,D4,kg,30.1
+P01031,Olives Smoked,D4,kg,23.21
+P01032,Ricotta Smoked,D4,kg,36.66
+P01033,Yogurt Aged,D4,kg,35.71
+P01034,Ham Light,D4,kg,34.9
+P01035,Mortadella Premium,D4,kg,44.02
+P01036,Mozzarella Herbed,D4,kg,60.74
+P01037,Turkey Breast Herbed,D4,kg,40.32
+P01038,Prosciutto Sliced,D4,kg,37.26
+P01039,Yogurt Light,D4,kg,23.86
+P01040,Provolone Premium,D4,kg,48.23
+P01041,Mortadella Aged,D4,kg,45.31
+P01042,Brie Smoked,D4,kg,30.97
+P01043,Parmesan Herbed,D4,kg,33.27
+P01044,Brie Aged,D4,kg,99.04
+P01045,Smoked Salmon Aged,D4,kg,69.9
+P01046,Cream Cheese Aged,D4,kg,34.3
+P01047,Salami Local,D4,kg,37.36
+P01048,Ham Sliced,D4,kg,53.88
+P01049,Salami Light,D4,kg,67.04
+P01050,Turkey Breast Premium,D4,kg,36.62
+P01051,Mozzarella Sliced,D4,kg,55.64
+P01052,Cream Cheese Whole,D4,kg,69.81
+P01053,Ham Whole,D4,kg,15.54
+P01054,Mozzarella Local,D4,kg,24.16
+P01055,Bacon Fresh,D4,kg,34.66
+P01056,Butter Herbed,D4,kg,48.08
+P01057,Ricotta Imported,D4,kg,31.86
+P01058,Parmesan Sliced,D4,kg,48.71
+P01059,Ham Herbed,D4,kg,75.0
+P01060,Ham Aged,D4,kg,31.02
+P01061,Cream Cheese Herbed,D4,kg,35.03
+P01062,Salami Aged,D4,kg,61.78
+P01063,Turkey Breast Sliced,D4,kg,55.0
+P01064,Brie Fresh,D4,kg,32.18
+P01065,Pate Premium,D4,kg,53.4
+P01066,Smoked Salmon Sliced,D4,kg,50.94
+P01067,Bacon Smoked,D4,kg,30.74
+P01068,Pate Aged,D4,kg,33.67
+P01069,Salami Sliced,D4,kg,46.23
+P01070,Mozzarella Aged,D4,kg,41.98
+P01071,Olives Sliced,D4,kg,67.62
+P01072,Bacon Aged,D4,kg,50.83
+P01073,Salami Premium,D4,kg,46.96
+P01074,Parmesan Whole,D4,kg,59.82
+P01075,Butter Aged,D4,kg,55.1
+P01076,Yogurt Imported,D4,kg,32.73
+P01077,Ricotta Whole,D4,kg,42.19
+P01078,Pate Fresh,D4,kg,49.57
+P01079,Salami Whole,D4,kg,93.17
+P01080,Salami Herbed,D4,kg,59.18
+P01081,Parmesan Aged,D4,kg,41.19
+P01082,Turkey Breast Aged,D4,kg,41.61
+P01083,Brie Light,D4,kg,39.35
+P01084,Butter Fresh,D4,kg,102.89
+P01085,Pate Whole,D4,kg,80.88
+P01086,Ricotta Sliced,D4,kg,35.67
+P01087,Pate Local,D4,kg,18.48
+P01088,Provolone Local,D4,kg,42.66
+P01089,Prosciutto Herbed,D4,kg,27.6
+P01090,Parmesan Premium,D4,kg,24.29
+P01091,Ricotta Local,D4,kg,30.25
+P01092,Turkey Breast Fresh,D4,kg,35.7
+P01093,Gouda Premium,D4,kg,39.23
+P01094,Gouda Fresh,D4,kg,41.78
+P01095,Gouda Aged,D4,kg,39.03
+P01096,Yogurt Fresh,D4,kg,22.36
+P01097,Mortadella Fresh,D4,kg,36.56
+P01098,Smoked Salmon Fresh,D4,kg,98.19
+P01099,Olives Herbed,D4,kg,55.57
+P01100,Cream Cheese Premium,D4,kg,34.83
+P01101,Ham Local,D4,kg,35.54
+P01102,Provolone Fresh,D4,kg,69.42
+P01103,Salami Imported,D4,kg,49.38
+P01104,Prosciutto Aged,D4,kg,116.62
+P01105,Smoked Salmon Whole,D4,kg,35.99
+P01106,Ricotta Premium,D4,kg,31.58
+P01107,Smoked Salmon Imported,D4,kg,89.65
+P01108,Salami Smoked,D4,kg,54.57
+P01109,Mozzarella Light,D4,kg,127.64
+P01110,Yogurt Premium,D4,kg,33.42
+P01111,Olives Premium,D4,kg,79.49
+P01112,Gouda Local,D4,kg,21.78
+P01113,Olives Local,D4,kg,46.19
+P01114,Mortadella Whole,D4,kg,22.72
+P01115,Cream Cheese Local,D4,kg,70.61
+P01116,Smoked Salmon Local,D4,kg,39.82
+P01117,Gouda Imported,D4,kg,51.37
+P01118,Gouda Sliced,D4,kg,19.48
+P01119,Provolone Imported,D4,kg,22.67
+P01120,Ham Fresh,D4,kg,31.46
+P01121,Yogurt Smoked,D4,kg,72.93
+P01122,Provolone Light,D4,kg,71.09
+P01123,Olives Light,D4,kg,81.57
+P01124,Cream Cheese Sliced,D4,kg,58.64
+P01125,Gouda Smoked,D4,kg,45.22
+P01126,Ham Premium,D4,kg,58.07
+P01127,Parmesan Fresh,D4,kg,22.1
+P01128,Ricotta Fresh,D4,kg,23.42
+P01129,Brie Whole,D4,kg,28.46
+P01130,Pate Light,D4,kg,19.7
+P01131,Turkey Breast Light,D4,kg,21.42
+P01132,Provolone Aged,D4,kg,62.24
+P01133,Prosciutto Premium,D4,kg,35.96
+P01134,Olives Whole,D4,kg,44.17
+P01135,Pate Sliced,D4,kg,52.04
+P01136,Mortadella Local,D4,kg,111.99
+P01137,Bacon Local,D4,kg,58.96
+P01138,Gouda Light,D4,kg,74.63
+P01139,Cream Cheese Fresh,D4,kg,15.47
+P01140,Butter Whole,D4,kg,33.07
+P01141,Provolone Smoked,D4,kg,63.24
+P01142,Bacon Light,D4,kg,33.09
+P01143,Ricotta Aged,D4,kg,55.75
+P01144,Smoked Salmon Light,D4,kg,19.3
+P01145,Butter Local,D4,kg,55.98
+P01146,Mortadella Smoked,D4,kg,45.15
+P01147,Turkey Breast Smoked,D4,kg,54.35
+P01148,Salami Fresh,D4,kg,29.91
+P01149,Olives Fresh,D4,kg,41.02
+P01150,Brie Herbed,D4,kg,51.13
+P01151,Yogurt Herbed,D4,kg,43.76
+P01152,Smoked Salmon Premium,D4,kg,41.4
+P01153,Butter Sliced,D4,kg,18.87
+P01154,Ricotta Herbed,D4,kg,20.47
+P01155,Provolone Herbed,D4,kg,25.48
+P01156,Prosciutto Light,D4,kg,69.73
+P01157,Prosciutto Imported,D4,kg,39.81
+P01158,Mortadella Herbed,D4,kg,52.04
+P01159,Parmesan Smoked,D4,kg,45.84
+P01160,Bacon Imported,D4,kg,80.73
+P01161,Sourdough Carrot,D5,unit,7.11
+P01162,Baguette Mini,D5,unit,7.23
+P01163,Whole Wheat Bread Vanilla,D5,unit,10.65
+P01164,Cookie Classic,D5,unit,10.91
+P01165,Donut Small,D5,unit,23.98
+P01166,Cake Small,D5,unit,4.84
+P01167,Baguette Large,D5,unit,11.01
+P01168,Cake Vanilla,D5,unit,14.36
+P01169,Sourdough Filled,D5,unit,6.7
+P01170,Muffin Orange,D5,unit,20.75
+P01171,Brownie Vanilla,D5,unit,14.79
+P01172,Cookie Mini,D5,unit,5.63
+P01173,Muffin Large,D5,unit,7.2
+P01174,Cake Corn,D5,unit,5.76
+P01175,Muffin Vanilla,D5,unit,7.4
+P01176,Whole Wheat Bread Mini,D5,unit,12.55
+P01177,Brownie Orange,D5,unit,3.21
+P01178,Baguette Vanilla,D5,unit,10.93
+P01179,Cheese Bread Mini,D5,unit,14.0
+P01180,Croissant Small,D5,unit,7.04
+P01181,Brownie Filled,D5,unit,7.21
+P01182,Cake Chocolate,D5,unit,8.16
+P01183,Cake Large,D5,unit,9.22
+P01184,Cookie Chocolate,D5,unit,5.54
+P01185,Baguette Corn,D5,unit,13.49
+P01186,French Bread Corn,D5,unit,32.56
+P01187,Sourdough Vanilla,D5,unit,10.05
+P01188,Brownie Corn,D5,unit,8.87
+P01189,Cake Carrot,D5,unit,24.94
+P01190,Sourdough Orange,D5,unit,11.97
+P01191,Muffin Filled,D5,unit,4.3
+P01192,Donut Classic,D5,unit,4.99
+P01193,Brownie Mini,D5,unit,6.97
+P01194,Cake Mini,D5,unit,25.73
+P01195,Brownie Large,D5,unit,9.31
+P01196,Muffin Mini,D5,unit,9.05
+P01197,Donut Mini,D5,unit,5.22
+P01198,Cheese Bread Classic,D5,unit,9.31
+P01199,French Bread Classic,D5,unit,15.45
+P01200,Cheese Bread Carrot,D5,unit,15.07
+P01201,Donut Large,D5,unit,5.75
+P01202,Baguette Chocolate,D5,unit,14.14
+P01203,Whole Wheat Bread Filled,D5,unit,9.0
+P01204,Whole Wheat Bread Small,D5,unit,9.03
+P01205,Muffin Chocolate,D5,unit,14.97
+P01206,Sourdough Large,D5,unit,27.25
+P01207,Whole Wheat Bread Carrot,D5,unit,6.76
+P01208,Croissant Orange,D5,unit,23.09
+P01209,Cheese Bread Orange,D5,unit,6.44
+P01210,Baguette Filled,D5,unit,5.87
+P01211,French Bread Large,D5,unit,7.44
+P01212,Sourdough Classic,D5,unit,7.32
+P01213,Cheese Bread Corn,D5,unit,11.0
+P01214,Croissant Mini,D5,unit,9.53
+P01215,Whole Wheat Bread Chocolate,D5,unit,6.08
+P01216,Cheese Bread Filled,D5,unit,4.61
+P01217,Sourdough Corn,D5,unit,6.14
+P01218,Baguette Small,D5,unit,15.69
+P01219,Cheese Bread Small,D5,unit,14.97
+P01220,Cheese Bread Chocolate,D5,unit,8.17
+P01221,Muffin Small,D5,unit,8.14
+P01222,Croissant Corn,D5,unit,14.58
+P01223,Cookie Vanilla,D5,unit,5.03
+P01224,French Bread Small,D5,unit,7.31
+P01225,Muffin Classic,D5,unit,9.98
+P01226,Muffin Corn,D5,unit,15.74
+P01227,Cookie Carrot,D5,unit,19.99
+P01228,Cake Classic,D5,unit,8.28
+P01229,Cake Filled,D5,unit,6.99
+P01230,Sourdough Mini,D5,unit,10.75
+P01231,Croissant Filled,D5,unit,6.52
+P01232,Croissant Large,D5,unit,10.13
+P01233,Baguette Orange,D5,unit,17.12
+P01234,Croissant Carrot,D5,unit,7.86
+P01235,Cheese Bread Vanilla,D5,unit,5.07
+P01236,Croissant Chocolate,D5,unit,9.28
+P01237,French Bread Orange,D5,unit,9.21
+P01238,Cookie Small,D5,unit,8.84
+P01239,Whole Wheat Bread Corn,D5,unit,14.25
+P01240,Donut Vanilla,D5,unit,16.74
+P01241,Cookie Filled,D5,unit,4.86
+P01242,French Bread Vanilla,D5,unit,17.22
+P01243,Sourdough Small,D5,unit,7.66
+P01244,Whole Wheat Bread Classic,D5,unit,7.0
+P01245,Donut Corn,D5,unit,21.86
+P01246,French Bread Mini,D5,unit,8.71
+P01247,Brownie Carrot,D5,unit,26.57
+P01248,Whole Wheat Bread Large,D5,unit,22.83
+P01249,Donut Orange,D5,unit,4.63
+P01250,Cookie Orange,D5,unit,12.14
+P01251,Baguette Classic,D5,unit,6.64
+P01252,Whole Wheat Bread Orange,D5,unit,13.67
+P01253,Brownie Classic,D5,unit,11.41
+P01254,Donut Carrot,D5,unit,5.66
+P01255,Baguette Carrot,D5,unit,9.79
+P01256,Brownie Small,D5,unit,11.31
+P01257,French Bread Carrot,D5,unit,11.97
+P01258,Cookie Large,D5,unit,13.32
+P01259,Donut Filled,D5,unit,8.43
+P01260,Donut Chocolate,D5,unit,6.03
+P01261,Cake Orange,D5,unit,14.35
+P01262,Cheese Bread Large,D5,unit,14.24
+P01263,Sourdough Chocolate,D5,unit,4.96
+P01264,Brownie Chocolate,D5,unit,6.73
+P01265,Muffin Carrot,D5,unit,11.32
+P01266,Croissant Vanilla,D5,unit,6.89
+P01267,Cookie Corn,D5,unit,11.51
+P01268,French Bread Chocolate,D5,unit,6.06
+P01269,French Bread Filled,D5,unit,8.79
+P01270,Croissant Classic,D5,unit,12.28
+P01271,Rice and Beans Spicy,D6,kg,13.92
+P01272,Salad Bowl Classic,D6,kg,8.58
+P01273,Rice and Beans Family,D6,kg,11.39
+P01274,Sandwich Classic,D6,kg,10.27
+P01275,Pasta Salad Premium,D6,kg,23.2
+P01276,Pasta Salad Medium,D6,kg,11.18
+P01277,Quiche Classic,D6,kg,24.87
+P01278,Sandwich Vegan,D6,kg,18.85
+P01279,Pasta Salad Family,D6,kg,12.26
+P01280,Wrap Classic,D6,kg,15.04
+P01281,Quiche Premium,D6,kg,8.33
+P01282,Lasagna Fit,D6,kg,12.52
+P01283,Fruit Salad Small,D6,kg,18.07
+P01284,Stroganoff Fit,D6,kg,14.28
+P01285,Pasta Salad Light,D6,kg,12.37
+P01286,Vegetable Pie Light,D6,kg,9.53
+P01287,Roast Beef Vegan,D6,kg,12.13
+P01288,Soup Classic,D6,kg,14.38
+P01289,Soup Small,D6,kg,18.66
+P01290,Lasagna Premium,D6,kg,26.25
+P01291,Roast Beef Premium,D6,kg,13.4
+P01292,Vegetable Pie Family,D6,kg,22.38
+P01293,Quiche Small,D6,kg,11.51
+P01294,Salad Bowl Medium,D6,kg,7.42
+P01295,Salad Bowl Small,D6,kg,9.05
+P01296,Wrap Medium,D6,kg,8.0
+P01297,Wrap Vegan,D6,kg,13.57
+P01298,Pasta Salad Fit,D6,kg,14.88
+P01299,Roast Beef Family,D6,kg,11.42
+P01300,Vegetable Pie Kids,D6,kg,10.69
+P01301,Vegetable Pie Premium,D6,kg,14.34
+P01302,Stroganoff Premium,D6,kg,8.89
+P01303,Pasta Salad Spicy,D6,kg,24.1
+P01304,Roast Beef Medium,D6,kg,10.83
+P01305,Fruit Salad Fit,D6,kg,5.74
+P01306,Sandwich Small,D6,kg,25.12
+P01307,Roast Beef Fit,D6,kg,11.75
+P01308,Stroganoff Classic,D6,kg,22.06
+P01309,Vegetable Pie Medium,D6,kg,26.97
+P01310,Rice and Beans Medium,D6,kg,13.74
+P01311,Soup Premium,D6,kg,11.31
+P01312,Quiche Kids,D6,kg,9.19
+P01313,Vegetable Pie Fit,D6,kg,32.65
+P01314,Stroganoff Light,D6,kg,9.2
+P01315,Soup Fit,D6,kg,5.12
+P01316,Fruit Salad Classic,D6,kg,23.06
+P01317,Grilled Chicken Classic,D6,kg,21.89
+P01318,Fruit Salad Light,D6,kg,22.83
+P01319,Salad Bowl Kids,D6,kg,8.75
+P01320,Salad Bowl Premium,D6,kg,7.92
+P01321,Roast Beef Kids,D6,kg,7.69
+P01322,Fruit Salad Premium,D6,kg,12.33
+P01323,Salad Bowl Spicy,D6,kg,5.86
+P01324,Grilled Chicken Light,D6,kg,15.1
+P01325,Grilled Chicken Spicy,D6,kg,4.43
+P01326,Lasagna Spicy,D6,kg,10.96
+P01327,Sandwich Kids,D6,kg,16.58
+P01328,Vegetable Pie Classic,D6,kg,27.64
+P01329,Sandwich Light,D6,kg,13.15
+P01330,Rice and Beans Kids,D6,kg,10.79
+P01331,Salad Bowl Light,D6,kg,12.27
+P01332,Soup Spicy,D6,kg,25.12
+P01333,Stroganoff Family,D6,kg,12.67
+P01334,Rice and Beans Vegan,D6,kg,10.96
+P01335,Sandwich Premium,D6,kg,11.02
+P01336,Soup Family,D6,kg,12.01
+P01337,Quiche Spicy,D6,kg,11.9
+P01338,Roast Beef Classic,D6,kg,16.73
+P01339,Wrap Family,D6,kg,6.18
+P01340,Soup Vegan,D6,kg,6.67
+P01341,Quiche Light,D6,kg,27.19
+P01342,Soup Medium,D6,kg,10.17
+P01343,Roast Beef Small,D6,kg,21.53
+P01344,Lasagna Medium,D6,kg,7.88
+P01345,Fruit Salad Spicy,D6,kg,10.65
+P01346,Pasta Salad Small,D6,kg,5.27
+P01347,Grilled Chicken Medium,D6,kg,11.94
+P01348,Sandwich Spicy,D6,kg,43.35
+P01349,Fruit Salad Vegan,D6,kg,16.51
+P01350,Grilled Chicken Family,D6,kg,8.91
+P01351,Quiche Medium,D6,kg,13.78
+P01352,Lasagna Small,D6,kg,16.96
+P01353,Wrap Light,D6,kg,11.79
+P01354,Grilled Chicken Vegan,D6,kg,19.69
+P01355,Quiche Fit,D6,kg,13.17
+P01356,Pasta Salad Vegan,D6,kg,13.14
+P01357,Fruit Salad Family,D6,kg,17.62
+P01358,Vegetable Pie Spicy,D6,kg,9.87
+P01359,Grilled Chicken Kids,D6,kg,10.75
+P01360,Quiche Family,D6,kg,5.9
+P01361,Roast Beef Light,D6,kg,10.18
+P01362,Salad Bowl Family,D6,kg,13.29
+P01363,Wrap Kids,D6,kg,11.94
+P01364,Grilled Chicken Fit,D6,kg,8.55
+P01365,Lasagna Light,D6,kg,20.05
+P01366,Soup Kids,D6,kg,15.19
+P01367,Stroganoff Small,D6,kg,13.2
+P01368,Salad Bowl Fit,D6,kg,19.28
+P01369,Lasagna Kids,D6,kg,11.95
+P01370,Grilled Chicken Small,D6,kg,19.47
+P01371,Rice and Beans Small,D6,kg,25.34
+P01372,Rice and Beans Fit,D6,kg,23.56
+P01373,Lasagna Vegan,D6,kg,10.26
+P01374,Soup Light,D6,kg,15.75
+P01375,Wrap Spicy,D6,kg,11.84
+P01376,Sandwich Medium,D6,kg,9.39
+P01377,Fruit Salad Kids,D6,kg,8.54
+P01378,Stroganoff Vegan,D6,kg,12.91
+P01379,Sandwich Family,D6,kg,17.69
+P01380,Roast Beef Spicy,D6,kg,7.81
+P01381,Sandwich Fit,D6,kg,8.41
+P01382,Rice and Beans Light,D6,kg,8.8
+P01383,Wrap Premium,D6,kg,15.24
+P01384,Wrap Fit,D6,kg,6.54
+P01385,Pasta Salad Kids,D6,kg,12.92
+P01386,Quiche Vegan,D6,kg,9.41
+P01387,Stroganoff Spicy,D6,kg,33.81
+P01388,Grilled Chicken Premium,D6,kg,8.31
+P01389,Rice and Beans Classic,D6,kg,5.88
+P01390,Fruit Salad Medium,D6,kg,9.67
+P01391,Salad Bowl Vegan,D6,kg,18.4
+P01392,Lasagna Family,D6,kg,8.24
+P01393,Stroganoff Medium,D6,kg,9.01
+P01394,Pasta Salad Classic,D6,kg,11.21
+P01395,Vegetable Pie Small,D6,kg,4.2
+P01396,Rice and Beans Premium,D6,kg,12.75
+P01397,Vegetable Pie Vegan,D6,kg,10.02
+P01398,Lasagna Classic,D6,kg,12.54
+P01399,Stroganoff Kids,D6,kg,13.04
+P01400,Wrap Small,D6,kg,17.35
+P01401,Disposable Gloves Heavy Duty,D7,unit,2.01
+P01402,Plastic Bag Small,D7,unit,8.26
+P01403,Tray Eco,D7,unit,16.63
+P01404,Hair Net Medium,D7,unit,4.45
+P01405,Cleaning Liquid Pack 100,D7,unit,22.94
+P01406,Disposable Gloves Industrial,D7,unit,3.21
+P01407,Disposable Gloves Medium,D7,unit,1.01
+P01408,Hair Net Heavy Duty,D7,unit,12.17
+P01409,Cling Film Large,D7,unit,13.95
+P01410,Plastic Bag Eco,D7,unit,19.98
+P01411,Disposable Gloves Roll,D7,unit,2.57
+P01412,Foam Box Medium,D7,unit,20.89
+P01413,Tray Medium,D7,unit,12.3
+P01414,Paper Bag Eco,D7,unit,9.64
+P01415,Disposable Gloves Pack 500,D7,unit,12.28
+P01416,Plastic Bag Heavy Duty,D7,unit,2.82
+P01417,Paper Roll Heavy Duty,D7,unit,8.56
+P01418,Paper Roll Pack 100,D7,unit,13.11
+P01419,Plastic Bag Large,D7,unit,21.88
+P01420,Hair Net Standard,D7,unit,10.56
+P01421,Cling Film Small,D7,unit,1.3
+P01422,Cling Film Heavy Duty,D7,unit,14.02
+P01423,Plastic Bag Industrial,D7,unit,12.73
+P01424,Hair Net Large,D7,unit,11.23
+P01425,Disposable Gloves Standard,D7,unit,5.12
+P01426,Tray Heavy Duty,D7,unit,4.46
+P01427,Cling Film Pack 500,D7,unit,21.95
+P01428,Foam Box Standard,D7,unit,10.6
+P01429,Foam Box Industrial,D7,unit,5.9
+P01430,Tray Pack 100,D7,unit,10.48
+P01431,Hair Net Industrial,D7,unit,18.35
+P01432,Hair Net Eco,D7,unit,2.86
+P01433,Disposable Gloves Large,D7,unit,18.99
+P01434,Cling Film Medium,D7,unit,14.54
+P01435,Label Roll Standard,D7,unit,11.63
+P01436,Label Roll Large,D7,unit,20.74
+P01437,Paper Bag Small,D7,unit,12.79
+P01438,Cleaning Liquid Small,D7,unit,22.97
+P01439,Tray Roll,D7,unit,17.56
+P01440,Paper Roll Standard,D7,unit,11.84
+P01441,Paper Roll Large,D7,unit,2.22
+P01442,Label Roll Medium,D7,unit,13.79
+P01443,Label Roll Pack 100,D7,unit,17.7
+P01444,Paper Roll Roll,D7,unit,21.19
+P01445,Cling Film Eco,D7,unit,16.04
+P01446,Foam Box Large,D7,unit,7.71
+P01447,Hair Net Roll,D7,unit,13.2
+P01448,Cleaning Liquid Pack 500,D7,unit,21.12
+P01449,Label Roll Heavy Duty,D7,unit,22.38
+P01450,Cling Film Standard,D7,unit,24.97
+P01451,Paper Roll Medium,D7,unit,24.13
+P01452,Tray Pack 500,D7,unit,14.87
+P01453,Paper Bag Large,D7,unit,11.36
+P01454,Cling Film Industrial,D7,unit,9.89
+P01455,Hair Net Pack 500,D7,unit,10.29
+P01456,Paper Bag Pack 100,D7,unit,22.71
+P01457,Cleaning Liquid Industrial,D7,unit,13.99
+P01458,Label Roll Small,D7,unit,6.63
+P01459,Paper Bag Medium,D7,unit,20.96
+P01460,Disposable Gloves Pack 100,D7,unit,0.08
+P01461,Disposable Gloves Eco,D7,unit,13.96
+P01462,Paper Bag Heavy Duty,D7,unit,11.14
+P01463,Label Roll Roll,D7,unit,5.57
+P01464,Cleaning Liquid Medium,D7,unit,2.52
+P01465,Hair Net Small,D7,unit,18.39
+P01466,Hair Net Pack 100,D7,unit,4.77
+P01467,Tray Industrial,D7,unit,6.71
+P01468,Paper Bag Standard,D7,unit,3.97
+P01469,Paper Roll Eco,D7,unit,14.26
+P01470,Plastic Bag Standard,D7,unit,5.23
+P01471,Tray Standard,D7,unit,11.96
+P01472,Cleaning Liquid Large,D7,unit,16.54
+P01473,Foam Box Heavy Duty,D7,unit,10.72
+P01474,Label Roll Eco,D7,unit,8.54
+P01475,Cleaning Liquid Heavy Duty,D7,unit,6.08
+P01476,Foam Box Small,D7,unit,8.1
+P01477,Paper Bag Pack 500,D7,unit,2.88
+P01478,Cling Film Pack 100,D7,unit,0.62
+P01479,Tray Small,D7,unit,12.69
+P01480,Cleaning Liquid Standard,D7,unit,22.99
+P01481,Cleaning Liquid Roll,D7,unit,13.27
+P01482,Plastic Bag Roll,D7,unit,22.69
+P01483,Label Roll Industrial,D7,unit,1.46
+P01484,Label Roll Pack 500,D7,unit,21.52
+P01485,Disposable Gloves Small,D7,unit,13.29
+P01486,Cling Film Roll,D7,unit,22.8
+P01487,Foam Box Eco,D7,unit,20.45
+P01488,Foam Box Roll,D7,unit,5.3
+P01489,Plastic Bag Pack 100,D7,unit,5.65
+P01490,Cleaning Liquid Eco,D7,unit,15.22
+P01491,Paper Bag Roll,D7,unit,7.29
+P01492,Paper Roll Pack 500,D7,unit,12.27
+P01493,Foam Box Pack 100,D7,unit,6.17
+P01494,Paper Bag Industrial,D7,unit,7.35
+P01495,Tray Large,D7,unit,16.25
+P01496,Paper Roll Small,D7,unit,13.93
+P01497,Plastic Bag Pack 500,D7,unit,23.01
+P01498,Plastic Bag Medium,D7,unit,24.18
+P01499,Foam Box Pack 500,D7,unit,22.84
+P01500,Paper Roll Industrial,D7,unit,2.35

@@ -1,0 +1,47 @@
+vendor_id,vendor_name,default_account_id
+V001,Payroll - store staff,6.1.01
+V002,Payroll taxes and benefits,6.1.02
+V003,Payroll - overtime,6.1.03
+V004,Benefit Card Co,6.1.04
+V005,Urban Transit Pass,6.1.04
+V006,Head office - staff pool,6.1.05
+V007,Landlord Jequitiba,6.2.01
+V008,Landlord Aroeira,6.2.01
+V009,Landlord Ipe Amarelo,6.2.01
+V010,Landlord Cedro,6.2.01
+V011,Landlord Sibipiruna,6.2.01
+V012,Landlord Manaca,6.2.01
+V013,Landlord Quaresmeira,6.2.01
+V014,Landlord Tipuana,6.2.01
+V015,City Treasury,6.2.02
+V016,Mall and Plaza Admin,6.2.03
+V017,SafeGuard Insurance,6.2.04
+V018,Metro Power Utility,6.3.01
+V019,Regional Water Company,6.3.02
+V020,NetLink Telecom,6.3.03
+V021,FiberOne,6.3.03
+V022,GasFlow Distribution,6.3.04
+V023,CoolTech Refrigeration,6.4.01
+V024,Polar Service Co,6.4.01
+V025,BuildRight Maintenance,6.4.02
+V026,FixIt Facilities,6.4.02
+V027,Equipment Masters,6.4.03
+V028,ScaleCheck Repairs,6.4.03
+V029,FastRoute Logistics,6.5.01
+V030,Green Freight,6.5.01
+V031,Last Mile Couriers,6.5.01
+V032,Fuel Station Network,6.5.02
+V033,Fleet Care Garage,6.5.03
+V034,PrintPro Graphics,6.6.01
+V035,Local Radio Media,6.6.01
+V036,Promo Events Agency,6.6.02
+V037,Office and Store Supply Co,6.7.01
+V038,PackMart Supplies,6.7.01
+V039,CleanAll Distributors,6.7.02
+V040,RetailSoft Systems,6.7.03
+V041,CloudDesk IT,6.7.03
+V042,Mendes and Partners Accounting,6.7.04
+V043,Head office - services pool,6.7.05
+V044,Card Acquirer,6.8.01
+V045,Commercial Bank,6.8.02
+V046,City Licensing Office,6.8.03

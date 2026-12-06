@@ -1,0 +1,30 @@
+account_id,account_name,group_id,group_name,cost_behavior
+6.1.01,Salaries and wages,G1,Personnel,variable
+6.1.02,Payroll taxes and benefits,G1,Personnel,variable
+6.1.03,Overtime,G1,Personnel,variable
+6.1.04,Meal and transport vouchers,G1,Personnel,variable
+6.1.05,Head office staff allocation,G1,Personnel,allocation
+6.2.01,Rent,G2,Occupancy,fixed
+6.2.02,Property tax,G2,Occupancy,fixed
+6.2.03,Common area fees,G2,Occupancy,fixed
+6.2.04,Insurance,G2,Occupancy,annual
+6.3.01,Electricity,G3,Utilities,variable
+6.3.02,Water and sewage,G3,Utilities,variable
+6.3.03,Telecom and internet,G3,Utilities,fixed
+6.3.04,Gas,G3,Utilities,variable
+6.4.01,Refrigeration maintenance,G4,Maintenance,variable
+6.4.02,Building maintenance,G4,Maintenance,variable
+6.4.03,Equipment repair,G4,Maintenance,variable
+6.5.01,Freight and delivery,G5,Logistics,variable
+6.5.02,Fuel,G5,Logistics,variable
+6.5.03,Vehicle maintenance,G5,Logistics,variable
+6.6.01,Flyers and media,G6,Marketing,variable
+6.6.02,In-store promotions,G6,Marketing,variable
+6.7.01,Operating supplies,G7,Administrative,variable
+6.7.02,Cleaning supplies,G7,Administrative,variable
+6.7.03,Software and IT services,G7,Administrative,fixed
+6.7.04,Accounting and legal,G7,Administrative,fixed
+6.7.05,Head office services allocation,G7,Administrative,allocation
+6.8.01,Card processing fees,G8,Fees and Taxes,variable
+6.8.02,Bank fees,G8,Fees and Taxes,variable
+6.8.03,Local fees and licenses,G8,Fees and Taxes,annual

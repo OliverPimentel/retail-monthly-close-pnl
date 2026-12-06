@@ -1,0 +1,8 @@
+department_id,department_name,has_sales
+D1,Produce,1
+D2,Grocery,1
+D3,Butcher,1
+D4,Deli,1
+D5,Bakery,1
+D6,Prepared Foods,1
+D7,Supplies,0
