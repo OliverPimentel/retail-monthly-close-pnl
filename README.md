@@ -224,7 +224,7 @@ after setting the data folder path at the top of the file.
 Power BI: open `powerbi/FreshMart_Monthly_Close.pbip` (Power BI Project format, so every
 measure, table and visual is a text file you can read in the repository). The data
 cache is not in the repository, so the report opens empty. Set the `DataFolder` parameter
-(default `C:\portifolio\retail-monthly-close-pnl\data\`) to your local `data/` folder
+(default `C:\FreshMart\data\`) to your local `data/` folder
 in Transform data, Manage parameters, then click Refresh. A PDF export of the report is in `docs/`.
 
 ## What I would add next
