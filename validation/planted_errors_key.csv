@@ -1,0 +1,15 @@
+error_type,reference,store_id,detail,month,amount
+E1 misposted cost center,V023-12764,S04,S02,5,182400.0
+E1 misposted cost center,V025-12832,S04,S08,9,126900.0
+E1 misposted cost center,V027-12236,S01,S05,7,48300.0
+E2 wrong account,V024-10585,S03,6.4.01 -> 6.7.01,2,9516.87
+E2 wrong account,V025-10784,S03,6.4.02 -> 6.7.01,4,4916.9
+E2 wrong account,V023-10781,S03,6.4.01 -> 6.7.01,6,5850.82
+E2 wrong account,V028-10897,S03,6.4.03 -> 6.7.01,8,9177.25
+E2 wrong account,V025-11029,S03,6.4.02 -> 6.7.01,10,4481.45
+E3 allocation percentage,ALLOC-2025-03,S04,+6.8 pts on both pools,3,95771.2
+E3 allocation percentage,ALLOC-2025-04,S04,+6.8 pts on both pools,4,96056.8
+E3 allocation percentage,ALLOC-2025-05,S04,+6.8 pts on both pools,5,96342.4
+E3 allocation percentage,ALLOC-2025-06,S04,+6.8 pts on both pools,6,96628.0
+E4 duplicate posting,V017-10100,S04,6.2.04,3,125350.42
+E4 duplicate posting,V018-11462,S06,6.3.01,7,43047.16
