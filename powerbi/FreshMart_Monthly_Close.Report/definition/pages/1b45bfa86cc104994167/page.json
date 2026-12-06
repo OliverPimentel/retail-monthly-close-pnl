@@ -1,0 +1,13 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "1b45bfa86cc104994167",
+  "displayName": "Close Check",
+  "displayOption": "FitToPage",
+  "height": 1080,
+  "width": 1920,
+  "pageBinding": {
+    "name": "1cccc05784e42e79d298",
+    "type": "Default",
+    "parameters": []
+  }
+}
